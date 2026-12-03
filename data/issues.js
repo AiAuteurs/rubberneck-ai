@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-01 (225 entries)
+// Rubberneck issues.js — updated through 2026-12-05 (229 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,136 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2026-12-05": {
+    id: 227,
+    date: "2026-12-05",
+    slug: "runway",
+    headline: "TYPE A SENTENCE, GET A VIDEO. RUNWAY TURNS TEXT AND IMAGES INTO AI-MADE CLIPS.",
+    subheadline: "Runway is an AI creative platform that generates video, images and audio from a prompt. You can try it free before you pay, and new subscribers can use code MATASSA25 for 25% off.",
+    site: {
+      name: "Runway",
+      url: "https://runwayml.com/",
+      screenshot: "/assets/issues/runway.png",
+      category: "AI / Creative Tools",
+      vibe: "A film crew you rent by the credit",
+    },
+    body: `Not long ago, making a short video meant cameras, crews and a lot of money. Runway is one of the companies trying to change that. You type a description, or upload an image or clip, and its AI makes video.
+
+**What it is.** Runway describes itself as an AI creative platform, with the tagline "Create anything, anytime." Its pricing page lists tools for AI video, images and audio, and a mobile app for iPhone and Android. It names its own video models, Gen-4.5, Gen-4 and Gen-4 Turbo, along with models from other companies, such as Kling and Seedance. The page claims 60M+ creators and leading enterprises use it. That's Runway's own number.
+
+**What it costs.** There's a free plan with 125 one-time credits and 5GB of storage, which the page calls "free forever." Paid plans listed on the pricing page when I looked:
+
+- Standard: $12 a month, or $8.40 a month billed annually, with 625 credits a month and no watermarks.
+- Pro: $28 a month, or $19.60 billed annually, with 2,250 credits a month.
+- Max: $76 a month, or $53.20 billed annually, with 9,500 credits a month and early access to new models.
+
+**Heads up on credits.** AI video uses them quickly. On Runway's own examples, 625 credits is about 52 seconds of Gen-4.5 video, and one 5-second Gen-4.5 clip costs 60 credits. So the free plan covers only a few short clips. Standard and Pro credits don't roll over each month, per the FAQ. The site lists prices and credit costs as of today, and they change.
+
+**My disclosure.** I'm a Runway affiliate. My code, MATASSA25, gives new Runway subscribers 25% off any plan, and I earn a commission if you buy a paid plan with it. Runway didn't write this and doesn't review it. I picked it because it's one of the most talked-about AI video tools, and the free plan lets you try it before paying anything.
+
+**Honest notes:** the results depend heavily on your prompts, and many attempts won't be usable, so the credits can go faster than you expect. I haven't verified Runway's user numbers or tested every model it lists. If you're curious, start with the free plan and see how many clips you can make before spending a cent.
+
+Try one short idea. Then decide whether it's worth paying for.`,
+    affiliate_links: [
+      { label: "Try Runway — code MATASSA25 for 25% off", url: "https://runwayml.com/", code: "MATASSA25" },
+    ],
+    tags: ["ai","video","ai-video","creative","filmmaking","runway","tools","generative-ai"],
+    meta_description: "Runway turns text prompts and images into AI-generated video. Free plan to try, paid plans from $12 a month. Use code MATASSA25 for 25% off (affiliate).",
+    editors_note: "✅ AFFILIATE — Runway affiliate contract signed Nov 30. Code MATASSA25: new Runway subscribers get 25% off any plan; you earn $15 per person who buys a paid plan with it. No tracking link was provided, only the code, so the copy links to runwayml.com and tells readers about the code. If Runway sent a tracked link, send it and I'll use it. Disclosure is in the body and nothing is hidden. Runway's rules: do NOT share the code on coupon or discount sites or comment it on Runway's posts; no posting requirements otherwise. 3-month pilot, so the check-in is around the end of Feb. YOUR TO-DOS: (1) set up payouts at affiliates.runwayml.com with the email on your Runway account; they only pay partners who finish it, on the 1st of each month. (2) Decide on Max: Runway offers to move you from your CPP Unlimited plan to the free Max plan, but it's permanent and can't be reversed, and they won't do it by default. I haven't touched that. Facts: from runway.com/en/pricing as read Nov 30: tagline, 60M+ creators (their claim, labelled), model names, Free 125 one-time credits and 5GB, Standard $12 or $8.40 annual with 625 credits, Pro $28 or $19.60 with 2,250, Max $76 or $53.20 with 9,500, credit examples (625 credits is about 52 seconds of Gen-4.5; 60 credits per 5 seconds), and no rollover for Standard and Pro. The page showed no public 'Unlimited' plan. The page also mentions an extra 30% off the first year for annual plans, which I left out because it may overlap with your code and I don't know how they combine. I did not test Runway or confirm how the code is redeemed at checkout, so please try the code once yourself before it goes live. Dated Dec 5 (moved from Dec 2 at your request; Dec 2 to 4 are now open). Screenshot tip: the runwayml.com homepage or a generated clip.",
+  },
+
+  "2026-12-04": {
+    id: 228,
+    date: "2026-12-04",
+    slug: "hidden-brain",
+    headline: "WHY DO WE DO WHAT WE DO? THIS PODCAST DIGS INTO THE UNCONSCIOUS PATTERNS BEHIND HUMAN BEHAVIOR.",
+    subheadline: "Hidden Brain is a podcast hosted by Shankar Vedantam that uses psychology and storytelling to explore everything from the things we own to how love works.",
+    site: {
+      name: "Hidden Brain",
+      url: "https://www.hiddenbrain.org/",
+      screenshot: "/assets/issues/hidden-brain.png",
+      category: "Podcasts / Psychology",
+      vibe: "A podcast about why you did that",
+    },
+    body: `Why do we make the choices we make, even when we think we're being logical? Hidden Brain is a podcast built around that question.
+
+It's hosted by Shankar Vedantam, listed on the site as "Host and Executive Editor." According to the site, the show "explores the unconscious patterns that drive human behavior" and asks questions about "our complex and changing world." It describes its work as marked by "a commitment to scientific and journalistic rigor." That's the show's own description of itself.
+
+**What the episodes are like.** Recent episode titles on the homepage include "How Our Possessions Come to Possess Us," "Music and Your Mind," "Dropping the Mask," "How Love Really Works" and "The Story of Stories." So the topics run from everyday objects to music, relationships and storytelling, all viewed through psychology and human behavior.
+
+**How to listen.** The site links to Apple Podcasts, Spotify, Amazon Music and an RSS feed, so you can use almost any podcast app. There's also a newsletter that promises to take you "behind the scenes" and show what Shankar is reading, plus a shop, books and speaking pages.
+
+**Honest notes:** the homepage doesn't say how often new episodes come out, so check the episode list before you expect a weekly show. It also lists "Hidden Brain+" under "Go Deeper" without explaining what it costs or includes, and it has a Patreon link and a "Support Us" page. I don't know the details of those, so look before you sign up. A "Pandora" link on the page actually points to Stitcher, so it may be out of date. I haven't listened to the episodes myself, so I can't tell you which one to start with. Pick a title that sounds like something you've wondered about.
+
+Pick an episode that matches something you've wondered about, and listen on your next walk or drive.`,
+    affiliate_links: [],
+    tags: ["podcast","psychology","behavior","science","storytelling","mind","listening","free"],
+    meta_description: "Hidden Brain is a podcast hosted by Shankar Vedantam about the unconscious patterns that drive human behavior. Free on all major podcast apps.",
+    editors_note: "❌ No affiliate — a free podcast, so no product pick. Facts are from the hiddenbrain.org homepage as read Dec 3 (text only): host Shankar Vedantam (Host and Executive Editor), the show's own description ('explores the unconscious patterns that drive human behavior', 'a commitment to scientific and journalistic rigor', labelled as self-description), recent titles, listening links (Apple Podcasts, Spotify, Amazon Music, RSS), newsletter, shop, books, speaking pages, Patreon and Support Us, and 'Hidden Brain+' with no details given. The page doesn't state release frequency or whether NPR produces it, and the copy doesn't claim either. The Pandora link points to Stitcher, which the copy mentions. The page metadata shows a 2022 date even though the episode images look current, so the page may be only partly maintained. I haven't listened to any episode and named none as a starting point. Dated Dec 4 (moved from Dec 3 to make room for Wonder at your request). Screenshot tip: the homepage with the latest episode.",
+  },
+
+  "2026-12-03": {
+    id: 230,
+    date: "2026-12-03",
+    slug: "wonder",
+    headline: "AN INVITE-ONLY SCHOOL, STUDIO AND STAGE FOR PEOPLE MAKING FILMS WITH AI.",
+    subheadline: "Wonder is a community for AI filmmakers that mixes masterclasses, weekly critiques, showcases, paid job listings and a funded residency.",
+    site: {
+      name: "Wonder",
+      url: "https://joinwonder.film/",
+      screenshot: "/assets/issues/wonder.png",
+      category: "Film / Community",
+      vibe: "A clubhouse for AI filmmakers",
+    },
+    body: `AI video tools are multiplying fast, and the people using them well are often working alone. Wonder is an attempt to put them in one room.
+
+Its homepage calls it "the home of modern filmmaking" and "the school, studio and stage" for the field. The pitch is to "learn from the best filmmakers, get discovered and find paid opportunities." It says the community includes creators "from 100+ countries."
+
+**What's inside, per the site.** There are masterclasses, lessons and live jams taught by industry professionals, with sessions like a breakdown of the film KITA and a talk on making AI cinema feel real. There are weekly live critiques led by Wonder's studio team and guests, community threads on things like character consistency, upscaling and lighting, and showcases and competitions, including a curated set of community films called "Wonder Selections."
+
+**Work and money.** The site lists paid jobs, such as Senior Editor, Storyboard Artist and AI Creative, with day rates shown. Members also get perks it describes as "$1000+" in benefits and credits from AI tool partners, including Artlist, ElevenLabs and OpenArt. There's also the Beyond the Loop Residency, a four-month program that offers $25K in funding and studio support to produce an original short, and the page says creators keep ownership of their IP.
+
+**How to get in.** Wonder is invite-only. You can "request to be considered for an invite." The page doesn't explain how approval works or whether membership costs anything. It has an FAQ asking "Is Wonder free to join?" but no answer showed up when I read it, so check before you assume.
+
+**Disclosure and honest notes:** Rubberneck's founder, Michael Matassa, is a Founding Member of Wonder, which is why it's here. The testimonials and claims on the page, including the 100+ countries figure and the creators who say they got paid work within weeks, are Wonder's own marketing, and I haven't verified them. I haven't been inside the community, so this describes the public page only.`,
+    affiliate_links: [],
+    tags: ["film","AI filmmaking","community","education","creators","jobs","residency","invite-only"],
+    meta_description: "Wonder is an invite-only community for AI filmmakers with masterclasses, weekly critiques, showcases, paid jobs and a funded residency.",
+    editors_note: "❌ No affiliate link. Disclosure is in the copy: you're a Founding Member (your Sep 2025 email also mentioned a possible referral-earnings opportunity for founding members, 'more to follow'). If you now have a referral link or earn from referrals, tell me and I'll add it with the right disclosure; I haven't added one. Facts are from joinwonder.film as read Dec 3 (text only): tagline, learning and critique features, jobs with day rates, partner perks ($1000+ per the site), the Beyond the Loop Residency ($25K, four months, creators keep IP), invite-only access. The page didn't answer its own 'Is Wonder free to join?' FAQ, and the copy says so. Testimonials and numbers are labelled as Wonder's marketing. Not to be confused with Wonder Studios the production company; it is related per your email domain, but the copy describes only what the joinwonder.film page says. Dated Dec 3 at your request; Hidden Brain moved to Dec 4, the next open date. Screenshot tip: the top of the homepage with 'The home of modern filmmaking'.",
+  },
+
+  "2026-12-02": {
+    id: 229,
+    date: "2026-12-02",
+    slug: "ovrcome",
+    headline: "FACING A FEAR, ONE STEP AT A TIME: VR EXPOSURE THERAPY THAT A THERAPIST RUNS FROM A PHONE HEADSET.",
+    subheadline: "oVRcome is a platform that lets clinicians guide virtual reality exposure sessions for OCD, PTSD, phobias and social anxiety, in the clinic and between appointments.",
+    site: {
+      name: "oVRcome",
+      url: "https://www.ovrcome.io/",
+      screenshot: "/assets/issues/ovrcome.png",
+      category: "Health / Technology",
+      vibe: "A therapist's toolkit for facing fears in VR",
+    },
+    body: `Exposure therapy works by gradually facing the thing that frightens you, in a safe and structured way. The hard part is that a therapist can't always take you to a crowded elevator, an airport or a spider. oVRcome is built around that gap: it puts the situation in a VR headset instead.
+
+It comes in two forms. The website is aimed at clinicians, and its headline is "More exposure. Faster outcomes," and it describes the product as "clinician-directed VR exposure your patients can practice in clinic and between sessions." The site lists OCD, PTSD, phobias and social anxiety as the areas it covers. There is also an iPhone app for the general public: its App Store listing describes self-directed VR exposure and coping skills for phobias and anxiety (fear of spiders, heights, social anxiety), and says you can "do exposure therapy whenever you like." It is a subscription, listed at $28.99 a month or $199.99 a year in the US App Store when I checked, and prices may differ by country. The listing says it is not a licensed medical provider, doesn't diagnose and isn't a cure. It also says Meta Quest support is not yet available.
+
+**How it works, per the site.** It lays out four steps. The clinician *creates* a plan by choosing the client's anxiety type and building a hierarchy of exposures, from easier to harder. They *connect* by running a guided VR session live or remotely, seeing what the client sees. They *assign* VR exposures as homework between appointments. Then they *observe* engagement and participation in a clinician portal.
+
+**What the client needs.** The site says patients use "the phone they already own" in a smartphone VR headset, with companion apps on the App Store and Google Play. The library is described as "ultra HD, real-life 360° VR experiences."
+
+**Inside the app.** Your App Store screenshots show a course split into modules, such as "Gain Knowledge" (5 lessons), "Learn how to calm" (2 lessons) and "Change your mindset" (7 lessons), with VR simulations you unlock as you go, like driving down a quiet road with parked cars. The listing says it was "developed by clinical psychologists," and the app opens with a welcome from its founder, Adam Hutchinson. It is iPhone only and works with a VR headset.
+
+**Who it's for.** The page speaks to licensed clinicians, from solo practitioners to large clinics, and also has a section for health plans. It says a professional version of the clinician portal is now live and offers a "Start for free" sign-up. I couldn't see prices on the homepage; they're on a separate pricing page.
+
+**Honest notes:** the App Store showed a 3.5 star average from only 22 ratings when I looked, so that is a small sample. The listing also says "98% of mental health apps aren't clinically proven" and that oVRcome is "in the 2% you can trust." That is the company's own marketing, and I haven't checked it. the site claims use by "2,000+ clinics, universities and health systems in 89 countries" and "120,000+ VR exposure sessions delivered globally." Those are the company's own numbers. It has a "Published Research" section, but I couldn't check the studies from the page, and the testimonials are promotional rather than independent evidence. The site also says plainly that oVRcome supports clinicians and that they remain responsible for assessment, diagnosis and treatment decisions. The app is not a substitute for care. If you're struggling with anxiety, OCD or trauma, a licensed clinician is the right starting point, and you can ask whether a tool like this suits you. I haven't used the product.`,
+    affiliate_links: [],
+    tags: ["health","mental health","VR","therapy","OCD","anxiety","PTSD","phobias","clinicians"],
+    meta_description: "oVRcome is a clinician-directed VR platform for exposure-based therapy for OCD, PTSD, phobias and social anxiety, used in clinic and between sessions.",
+    editors_note: "❌ No affiliate. It's a clinician tool, so no product pick. Facts are from the ovrcome.io homepage as read Dec 3 (text only): headline, four-step workflow (create, connect, assign, observe), smartphone-headset use, companion apps, 'Start for free', pricing on a separate page I did not see, and the usage numbers (2,000+ clinics, 89 countries, 120,000+ sessions), which are labelled in the copy as the company's own. I could not check the Published Research section, and the copy says so and makes no claim about effectiveness. The copy repeats the site's own disclaimer that clinicians remain responsible for care and points readers to a licensed clinician. The public iPhone app and its prices come from the App Store listing (I did not open the app); the homepage itself is clinician-facing. An earlier draft wrongly said it was clinician-only; fixed. Sensitive topic, so please read the copy once before publishing. I haven't used the product. Dated Dec 2, the earliest open date. Screenshot tip: the top of the homepage with the headline.",
   },
 
   "2026-12-01": {
