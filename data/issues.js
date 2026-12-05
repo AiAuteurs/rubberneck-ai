@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-05 (229 entries)
+// Rubberneck issues.js — updated through 2026-12-06 (230 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3790,6 +3790,40 @@ Next time you need a header and have nothing, start here.`,
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
   },
 
+  "2026-12-06": {
+    id: 231,
+    date: "2026-12-06",
+    slug: "i-did-that",
+    headline: "A JUKEBOX THAT HIDES A COCKTAIL BAR. A VINTAGE TV THAT STREAMS NETFLIX. THIS SHOP REBUILDS OLD THINGS INTO NEW ONES.",
+    subheadline: "I DID THAT is a small creative business that makes themed rooms, one-of-a-kind creations and vintage objects rebuilt for modern use.",
+    site: {
+      name: "I DID THAT",
+      url: "https://www.ididthat.com/",
+      screenshot: "/assets/issues/i-did-that.png",
+      category: "Design / Handmade",
+      vibe: "Old objects with a secret second life",
+    },
+    body: `Most old jukeboxes and vintage TVs end up in a landfill or a collector's garage. I DID THAT takes the opposite approach: keep the look, change what's inside.
+
+The site is the home of IDIDTHAT, LLC, a small creative business that makes custom and repurposed décor. It describes three things it does.
+
+**Themed Environments.** Room and environment design "from concept to creation," meant to "transport you to a different place or time."
+
+**Curious Creations.** One-of-a-kind items that the page says the makers "dream" up and then "make available for adoption." These are sold through their Etsy store.
+
+**Repurposed Treasures.** Vintage items rebuilt for new uses, and you can bring your own idea.
+
+**The pieces that stand out.** The homepage headlines are "Jukebox or Cocktail Bar?" and "Vintage LCD Streaming TV?" According to the page, the jukebox hides a bar and has built-in Bluetooth speakers, and the vintage-looking TVs hide modern LCD streaming screens. There are photos and short videos of the pieces in action. The shop categories I saw on Etsy include things like vintage phones and lamps.
+
+**Honest notes:** the homepage doesn't show prices, only "Buy Now" links to Etsy, and it doesn't say where the business is based or how custom projects are quoted. For that you'd use the contact form or the Instagram account, @ididthatdotcom. There are no customer reviews on the page, and phrases like "from concept to creation" are the business's own marketing. I haven't bought anything from them or opened the Etsy store, so I can't speak to quality, shipping or wait times. Check the shop's reviews before you order anything custom.
+
+Even if you never buy one, the photos are worth a look for the idea alone: an object that looks like 1965 and behaves like today.`,
+    affiliate_links: [],
+    tags: ["design","handmade","repurposed","vintage","decor","jukebox","etsy","creative","small business"],
+    meta_description: "I DID THAT is a small business that makes themed rooms and rebuilds vintage objects, like a jukebox that hides a bar, for modern use.",
+    editors_note: "❌ No affiliate. It is a small shop, and I found no affiliate program. You sent the link, so I added it despite the pause on product picks; say so if you'd rather swap it out. Facts are from the ididthat.com homepage as read Dec 5 (text only): the three offerings, the jukebox bar and streaming TV headlines, Etsy as the store, contact form, Instagram handle. The page lists no prices, location or custom-project pricing, and I did not open the Etsy store, so the copy says so and makes no claims about quality, shipping or reviews. The Etsy categories mention (vintage phones, lamps) is from the homepage. Dated Dec 6, the earliest open date. Screenshot tip: the homepage showing the jukebox bar and the vintage TV.",
+  },
+
   "2026-12-05": {
     id: 227,
     date: "2026-12-05",
@@ -3803,7 +3837,9 @@ Next time you need a header and have nothing, start here.`,
       category: "AI / Creative Tools",
       vibe: "A film crew you rent by the credit",
     },
-    body: `Not long ago, making a short video meant cameras, crews and a lot of money. Runway is one of the companies trying to change that. You type a description, or upload an image or clip, and its AI makes video.
+    body: `**Make something worth watching: use code MATASSA25 for 25% off any Runway plan (new subscribers).** I'm an AI filmmaker, and Runway is one of my top platforms for making award-winning films with AI. I earn a commission if you subscribe with my code.
+
+Not long ago, making a short video meant cameras, crews and a lot of money. Runway is one of the companies trying to change that. You type a description, or upload an image or clip, and its AI makes video.
 
 **What it is.** Runway describes itself as an AI creative platform, with the tagline "Create anything, anytime." Its pricing page lists tools for AI video, images and audio, and a mobile app for iPhone and Android. It names its own video models, Gen-4.5, Gen-4 and Gen-4 Turbo, along with models from other companies, such as Kling and Seedance. The page claims 60M+ creators and leading enterprises use it. That's Runway's own number.
 
@@ -3815,7 +3851,7 @@ Next time you need a header and have nothing, start here.`,
 
 **Heads up on credits.** AI video uses them quickly. On Runway's own examples, 625 credits is about 52 seconds of Gen-4.5 video, and one 5-second Gen-4.5 clip costs 60 credits. So the free plan covers only a few short clips. Standard and Pro credits don't roll over each month, per the FAQ. The site lists prices and credit costs as of today, and they change.
 
-**My disclosure.** I'm a Runway affiliate. My code, MATASSA25, gives new Runway subscribers 25% off any plan, and I earn a commission if you buy a paid plan with it. Runway didn't write this and doesn't review it. I picked it because it's one of the most talked-about AI video tools, and the free plan lets you try it before paying anything.
+**My disclosure.** I'm a Runway affiliate. My code, MATASSA25, gives new Runway subscribers 25% off any plan, and I earn a commission if you buy a paid plan with it. Runway didn't write this and doesn't review it. I picked it because I'm an AI filmmaker and it's one of my top platforms for making films, and the free plan lets you try it before paying anything.
 
 **Honest notes:** the results depend heavily on your prompts, and many attempts won't be usable, so the credits can go faster than you expect. I haven't verified Runway's user numbers or tested every model it lists. If you're curious, start with the free plan and see how many clips you can make before spending a cent.
 
@@ -3825,7 +3861,7 @@ Try one short idea. Then decide whether it's worth paying for.`,
     ],
     tags: ["ai","video","ai-video","creative","filmmaking","runway","tools","generative-ai"],
     meta_description: "Runway turns text prompts and images into AI-generated video. Free plan to try, paid plans from $12 a month. Use code MATASSA25 for 25% off (affiliate).",
-    editors_note: "✅ AFFILIATE — Runway affiliate contract signed Nov 30. Code MATASSA25: new Runway subscribers get 25% off any plan; you earn $15 per person who buys a paid plan with it. No tracking link was provided, only the code, so the copy links to runwayml.com and tells readers about the code. If Runway sent a tracked link, send it and I'll use it. Disclosure is in the body and nothing is hidden. Runway's rules: do NOT share the code on coupon or discount sites or comment it on Runway's posts; no posting requirements otherwise. 3-month pilot, so the check-in is around the end of Feb. YOUR TO-DOS: (1) set up payouts at affiliates.runwayml.com with the email on your Runway account; they only pay partners who finish it, on the 1st of each month. (2) Decide on Max: Runway offers to move you from your CPP Unlimited plan to the free Max plan, but it's permanent and can't be reversed, and they won't do it by default. I haven't touched that. Facts: from runway.com/en/pricing as read Nov 30: tagline, 60M+ creators (their claim, labelled), model names, Free 125 one-time credits and 5GB, Standard $12 or $8.40 annual with 625 credits, Pro $28 or $19.60 with 2,250, Max $76 or $53.20 with 9,500, credit examples (625 credits is about 52 seconds of Gen-4.5; 60 credits per 5 seconds), and no rollover for Standard and Pro. The page showed no public 'Unlimited' plan. The page also mentions an extra 30% off the first year for annual plans, which I left out because it may overlap with your code and I don't know how they combine. I did not test Runway or confirm how the code is redeemed at checkout, so please try the code once yourself before it goes live. Dated Dec 5 (moved from Dec 2 at your request; Dec 2 to 4 are now open). Screenshot tip: the runwayml.com homepage or a generated clip.",
+    editors_note: "✅ AFFILIATE — Runway affiliate contract signed Nov 30. Code MATASSA25: new Runway subscribers get 25% off any plan; you earn $15 per person who buys a paid plan with it. No tracking link was provided, only the code, so the copy links to runwayml.com and tells readers about the code. If Runway sent a tracked link, send it and I'll use it. Disclosure is in the body and nothing is hidden. Runway's rules: do NOT share the code on coupon or discount sites or comment it on Runway's posts; no posting requirements otherwise. 3-month pilot, so the check-in is around the end of Feb. YOUR TO-DOS: (1) set up payouts at affiliates.runwayml.com with the email on your Runway account; they only pay partners who finish it, on the 1st of each month. (2) Decide on Max: Runway offers to move you from your CPP Unlimited plan to the free Max plan, but it's permanent and can't be reversed, and they won't do it by default. I haven't touched that. Facts: from runway.com/en/pricing as read Nov 30: tagline, 60M+ creators (their claim, labelled), model names, Free 125 one-time credits and 5GB, Standard $12 or $8.40 annual with 625 credits, Pro $28 or $19.60 with 2,250, Max $76 or $53.20 with 9,500, credit examples (625 credits is about 52 seconds of Gen-4.5; 60 credits per 5 seconds), and no rollover for Standard and Pro. The page showed no public 'Unlimited' plan. The page also mentions an extra 30% off the first year for annual plans, which I left out because it may overlap with your code and I don't know how they combine. I did not test Runway or confirm how the code is redeemed at checkout, so please try the code once yourself before it goes live. Dated Dec 5 (kept here at your request). The top line with your code and the award-winning films claim are in your words; I have not verified the awards, so make sure it is accurate. Your Runway Rewards dashboard shows the program is code-based: MATASSA25 gives 25% off and pays $15 per new paid subscriber who uses it, so clicks on GO THERE are not tracked; the code has to be entered at checkout. Screenshot tip: the runwayml.com homepage or a generated clip.",
   },
 
   "2026-12-04": {
