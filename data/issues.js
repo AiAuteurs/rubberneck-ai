@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-06 (230 entries)
+// Rubberneck issues.js — updated through 2026-12-07 (231 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,38 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2026-12-07": {
+    id: 232,
+    date: "2026-12-07",
+    slug: "musicle",
+    headline: "HEAR A FEW SECONDS OF A SONG. CAN YOU NAME THE ALBUM? MUSICLE IS A DAILY MUSIC-GUESSING GAME.",
+    subheadline: "Musicle plays you a short sample and asks you to pick the right answer, with themed versions for K-pop, jazz, classical, video games, Eurovision and more.",
+    site: {
+      name: "Musicle",
+      url: "https://musicle.app/",
+      screenshot: "/assets/issues/musicle.png",
+      category: "Games / Music",
+      vibe: "Wordle for your ears",
+    },
+    body: `If you like a daily puzzle and you like music, Musicle is the one that combines them. The homepage welcomes you to "your daily music-guessing game" with "two game modes and many flavors to play."
+
+**The two modes.** In regular mode you listen to one song and choose from four options. In royale mode you listen to six songs and choose from nine, and the site says one wrong click ends the game. There's a switch at the top of the page to move between them.
+
+**The flavors.** Each flavor is a themed version of the game. The homepage lists ones named brasil ("is that a brazil reference?"), classicle ("wordle people's concerts"), easy radio ("tuning in to the good old tunes"), euro contest ("that song competition"), gamer ("it's in the game"), hip hople ("and you don't stople"), hit parade ("what's hot this week"), jazzle ("all that jazzle"), k-pop ("made in south korea") and liverpool ("four and fabulous"). The page says it also has a Spanish version.
+
+**Extras.** The site describes a Challenge Mode with samples of only five seconds, a ranked Musicle League where rankings update every Friday, and a way to browse the last two weeks of past games. It says the music data and samples come from the Apple Music API, and that it was created by @adrianosbr.
+
+**What it costs.** It's free and supported by ads. The site also sells a one-time "Musicle Premium" payment that removes ads, but the page doesn't list a price and says it works on that device only, so a new browser or cleared history means paying again.
+
+**Honest notes:** the ads can be big. When I looked, the homepage showed banner ads for a trading platform, which have nothing to do with the game. I haven't played every flavor or checked how the ranked League works in practice. Try one flavor of music you know well first, then one you don't.
+
+Pick a flavor you know, play one round, and see how few seconds it takes you.`,
+    affiliate_links: [],
+    tags: ["game","music","daily","puzzle","quiz","wordle","free","browser game"],
+    meta_description: "Musicle is a free daily music-guessing game. Hear a short sample and pick the answer, with themed versions for K-pop, jazz, classical, video games and more.",
+    editors_note: "❌ No affiliate. A free ad-supported game, so no product pick. Facts are from musicle.app as read Dec 7 (text) plus your screenshot, which shows the modes, the flavor list and the tagline. The creator handle (@adrianosbr), Apple Music API, Challenge Mode, League, two weeks of past games and Premium details come from the page text; no Premium price is shown. I left out a detail in the page text about three secret albums per day because the screenshot says one song with four options and I could not reconcile them. I have not played every flavor. Screenshot: I cropped your capture to the logo, mode switch and flavor list so the forex ads are out (musicle.png). Dated Dec 7, the earliest open date.",
   },
 
   "2026-12-06": {
