@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-07 (231 entries)
+// Rubberneck issues.js — updated through 2026-12-09 (233 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,72 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2026-12-09": {
+    id: 234,
+    date: "2026-12-09",
+    slug: "travel-state-gov",
+    headline: "BEFORE YOU FLY, DO THIS FREE THING: TRAVEL.STATE.GOV TELLS AMERICANS WHAT'S SAFE, AND WHO TO CALL IF IT ISN'T.",
+    subheadline: "Travel.State.Gov is the U.S. State Department's travel site, with passport info, destination advisories, a free enrollment program and a 24/7 emergency helpline.",
+    site: {
+      name: "Travel.State.Gov",
+      url: "https://travel.state.gov/",
+      screenshot: "/assets/issues/travel-state-gov.png",
+      category: "Travel / Safety",
+      vibe: "The boring site that matters most when things go wrong",
+    },
+    body: `Most travel sites help you plan the fun part. This one is for the part you hope you never need: a lost passport, a natural disaster, an emergency in a country where you don't speak the language.
+
+Travel.State.Gov is the U.S. Department of State's consular website, for Americans traveling abroad and for foreign nationals seeking U.S. visas. Its headline is "Putting American Travelers First."
+
+**What's on it.** The homepage covers passports, where U.S. citizens can apply for a new one or renew an existing one, and travel information with destination-specific risk guidance and what to do if you need help abroad. It also covers visas for foreign nationals who want to travel to or immigrate to the U.S., guidance on international adoption and on parental child abduction, and getting copies of U.S. records or certifying documents for use abroad.
+
+**The free thing to do before a trip.** The site promotes STEP, the Smart Traveler Enrollment Program. Per the site, it lets the State Department contact you in an emergency, and sends you updates and alerts from the nearest U.S. embassy or consulate. The page describes it as free.
+
+**If something goes wrong.** The homepage lists emergency helplines: contact the nearest U.S. embassy, or call 24/7 at 888-407-4747 from the U.S. and Canada, or +1 202-501-4444 from anywhere else. Save one of those numbers in your phone before you leave.
+
+**Honest notes:** this is a government information site, not a booking site, and the homepage gives no passport or visa fees, only that STEP is free. It's aimed at Americans abroad and at people applying for U.S. visas, so it's not much use if you hold another passport, where your own government's travel service is the one to look up. When I looked, a banner at the top said the Department advises Americans worldwide to exercise increased caution; that kind of notice changes, so check the current advisory for your destination before you go. I haven't enrolled in STEP myself.
+
+Before your next trip, look up your destination, enroll in STEP and save the helpline number. It takes a few minutes and costs nothing.`,
+    affiliate_links: [],
+    tags: ["travel","safety","passport","visa","government","STEP","emergency","advisories"],
+    meta_description: "Travel.State.Gov is the U.S. State Department's travel site for passports, destination advisories, free STEP enrollment and a 24/7 emergency helpline for Americans abroad.",
+    editors_note: "❌ No affiliate. A government information site. Facts are from travel.state.gov as read Dec 7 (text, possibly a stored copy) plus your screenshot, which shows the headline, the emergency helplines and the Worldwide Caution banner. The copy states the helpline numbers as shown on the page, so please compare them against your screenshot (888-407-4747 and +1 202-501-4444) before publishing, since wrong emergency numbers would be a real problem. The page gives no fees, and the copy says so. The copy mentions the worldwide caution banner as of Dec 7 and tells readers to check current advisories. I have not enrolled in STEP. Not an official endorsement or affiliation: the copy is independent of the State Department. Dated Dec 9, the earliest open date. Screenshot: your capture with a few pixels trimmed at the edges (travel-state-gov.png).",
+  },
+
+  "2026-12-08": {
+    id: 233,
+    date: "2026-12-08",
+    slug: "workaway",
+    headline: "STAY FOR FREE IN 170 COUNTRIES BY LENDING A HAND. WORKAWAY MATCHES TRAVELLERS WITH HOSTS WHO NEED HELP.",
+    subheadline: "Workaway is a membership site where travellers give a few hours of help in exchange for a bed and meals with farms, families, NGOs and more.",
+    site: {
+      name: "Workaway",
+      url: "https://www.workaway.info/",
+      screenshot: "/assets/issues/workaway.png",
+      category: "Travel / Places",
+      vibe: "A few hours of help for a bed and a story",
+    },
+    body: `Hotels are expensive, and a lot of people around the world would happily trade a spare room and home-cooked meals for some help with the garden, the animals or the kids' English. Workaway is the site that connects the two.
+
+The homepage calls itself "the largest and safest community for cultural exchange, working holidays, volunteering, house & pet sitting in 170 countries." Its headline is "Travel differently, connect globally."
+
+**How it works.** You browse host listings by region, country or type of host, then contact the hosts you like directly. Hosts include families, NGOs, farms, schools, boats and animal-care projects. Travellers give help, such as work, in return for food and accommodation. Beyond that the site has a way to find a travel buddy, meetups and events, a language-partner feature, and reference letters you can use on a CV.
+
+**The numbers it shows.** The page lists 50,000+ opportunities, 738,625 verified reviews, a 4.9 average rating and a 99.7% host reply rate. These are the site's own figures. The page also counts 161,515 trees planted, and says a tree is planted for each new member.
+
+**Safety.** The site says it manually reviews every new traveller and host profile, offers optional ID verification, runs 24/7 email support, and has an "Emergency Help" feature that gives financial help for unplanned accommodation if a host fails to meet commitments. Projects involving children must follow child-protection guidelines.
+
+**What it costs.** Browsing is one thing; contacting hosts needs a paid membership. On Workaway's own signup page when I looked, a solo membership was US$69 a year and a couple or friends membership was US$79 a year, with "Plus" versions at US$89 and US$99 that add things like saved searches and host alerts. Prices change, and older articles online quote lower numbers, so check the signup page.
+
+**Honest notes:** the homepage text didn't show prices, so I took them from the signup page. The page gives the country count as 170 in the body, though other pages say slightly different numbers, so treat it as roughly that. Most exchanges are about trading help for room and board, not earning money, and the quality of a stay depends on the host. Read the reviews on any listing, agree on hours and meals before you go, and use the site's safety features. I haven't joined Workaway or stayed with a host.
+
+Start with the search box and see what's listed near somewhere you've always wanted to go.`,
+    affiliate_links: [],
+    tags: ["travel","volunteering","work exchange","budget travel","cultural exchange","farm stay","house sitting","membership"],
+    meta_description: "Workaway connects travellers with hosts in 170 countries who offer a bed and meals in exchange for a few hours of help. Membership starts at US$69 a year.",
+    editors_note: "❌ No affiliate link in this copy. Workaway appears to use referral-style links, so it may be worth asking them whether you can earn from signups; I haven't applied or confirmed a program exists. Facts are from workaway.info as read Dec 7 (text plus your screenshot): tagline, how it works, hosts, numbers (labelled as the site's own), safety features, tree planting. Prices come from workaway.info's signup page (Solo US\$69, Couple/Friends US\$79, Plus US\$89 and US\$99 per year), not the homepage, and may change. The homepage gave 170 countries in the body, and I left the other figures alone. I have not joined or stayed with a host. Possible overlap: you have run other travel picks (e.g. SeatMaps, Flighty), but nothing like this work-exchange idea. Dated Dec 8, the earliest open date. Screenshot: cropped your capture to the header, hero and the 'What kind of exchange' line, which removes the half-cut photo cards and the share button at the bottom (workaway.png). The sun logo is slightly clipped at the very top edge in your original.",
   },
 
   "2026-12-07": {
