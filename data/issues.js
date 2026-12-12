@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-09 (233 entries)
+// Rubberneck issues.js — updated through 2026-12-13 (237 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,134 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2026-12-13": {
+    id: 238,
+    date: "2026-12-13",
+    slug: "the-idioms",
+    headline: "WHY DOES 'WHEN PIGS FLY' MEAN NEVER? THE IDIOMS IS A FREE DICTIONARY OF PHRASES THAT DON'T MEAN WHAT THEY SAY.",
+    subheadline: "The Idioms is a free online dictionary of English idioms, with meanings, examples and a new Idiom of the Day, built for learners and the curious.",
+    site: {
+      name: "The Idioms",
+      url: "https://www.theidioms.com/",
+      screenshot: "/assets/issues/the-idioms.png",
+      category: "Language / Learning",
+      vibe: "A dictionary for phrases that make no literal sense",
+    },
+    body: `Tell someone to "break a leg" and, if English isn't their first language, you may cause alarm. Idioms are the phrases that mean something different from their words, and they're one of the hardest parts of learning English.
+
+The Idioms (theidioms.com) calls itself the "largest idioms dictionary." Its About page says it's an educational site run with "multinational writers and linguists," meant as a learning tool and for people preparing for exams such as IELTS and TOEFL. It lists traditional idioms and phrases, idiomatic compounds, similes and comparisons, and selected sayings and clichés.
+
+**What's on the homepage.** The top menu has Home, an A to Z Index, Idiom Topics, All Idioms, a Suggest form for adding your own, and Search. There's an "Idiom of the Day" box. When I looked, it showed "crash out," defined as suddenly losing control of your emotions, especially by becoming extremely angry or upset, with an example sentence. A "Cool Phrases" list suggested ones like "chill to the bone," "night owl" and "suited and booted," and there are browse lists by grammar type such as adjectives, nouns and pronouns. The page also has an Idioms Quiz button.
+
+**The explainer.** The homepage text explains that an idiom's meaning is different from the literal meaning of its words, using "when pigs fly" as the example of a phrase meaning something will never happen. It also points out that translating idioms into other languages can lose meaning.
+
+**What it costs.** Browsing is free. There's an ad-supported homepage and a link to an "Idiom dictionary subscription," but I didn't see what the subscription includes or costs.
+
+**Honest notes:** it's heavily ad-supported, and my screenshot had large banners and video-style ads around the content. I haven't checked how many idioms it holds, so I'm not repeating the "largest" claim as fact beyond saying that's how the site describes itself. Look up the origin as well as the definition: dictionary sites sometimes repeat popular but unproven stories about where a phrase came from.
+
+Try today's Idiom of the Day, then use it in a sentence before the day is over.`,
+    affiliate_links: [],
+    tags: ["language","English","idioms","dictionary","learning","ESL","words","free"],
+    meta_description: "The Idioms is a free online dictionary of English idioms with meanings, examples, an Idiom of the Day and topic lists, for learners and word lovers.",
+    editors_note: "❌ No affiliate. Free, ad-supported site. Facts are from your screenshot (nav, Idiom of the Day 'crash out', Cool Phrases, explainer text, Idioms Quiz button, subscription link) and theidioms.com/about from search (educational, writers and linguists, exam prep, kinds of idioms). I did not open the live homepage and could not verify the 'largest' claim, so the copy attributes it to the site. The URL I used is theidioms.com; the screenshot didn't show the address bar, so please confirm it. Your question about their ad revenue: I could not find real revenue, only third-party traffic (see my chat reply), so none of that is in the copy. Screenshot: cropped your capture (the-idioms.png) to the logo, nav, Idiom of the Day card and start of the article, because the ads around the page are distracting; it is a wide banner shape and the last text line is slightly clipped. Dated Dec 13, the earliest open date.",
+  },
+
+  "2026-12-12": {
+    id: 237,
+    date: "2026-12-12",
+    slug: "fema-flood-map-service-center",
+    headline: "BEFORE YOU BUY OR RENT A HOUSE, TYPE THE ADDRESS INTO THIS FREE FEMA MAP. IT SHOWS THE FLOOD ZONE.",
+    subheadline: "The FEMA Flood Map Service Center is the official place to look up the flood map for any U.S. address, free, and download or print it.",
+    site: {
+      name: "FEMA Flood Map Service Center",
+      url: "https://msc.fema.gov/portal/home",
+      screenshot: "/assets/issues/fema-flood-map.png",
+      category: "Civics / Resources",
+      vibe: "The map your landlord hopes you don't check",
+    },
+    body: `Most homeowners insurance doesn't cover flood damage, and plenty of people find out after the water arrives. There's a free federal map that can tell you your risk before you sign anything.
+
+The Flood Map Service Center, or MSC, describes itself as "the official public source for flood hazard information produced in support of the National Flood Insurance Program." The homepage says to use it to find your official flood map and other flood hazard products, and to better understand flood risk.
+
+**How to use it.** The first thing on the page is a search box: "Enter an address, a place, or longitude/latitude coordinates." Type in an address and the site returns the flood map for that location. FEMA's guides say that in areas with modern digital data you can also open an interactive map, and that you can print or download a section of the map called a FIRMette. The map shows flood zones, such as the "Zone AE" and "Floodway" labels in the example image on the homepage.
+
+**Going deeper.** A "Search All Products" page covers the full range of flood-risk products for a community, and the homepage says it was recently updated so you can download a list of the results to print or open in a spreadsheet. There's an email subscription that alerts you when new products are posted for an area, plus help pages and a contact link.
+
+**What it costs.** FEMA provides the mapping products online free of charge.
+
+**Honest notes:** a map is a snapshot. The homepage itself warns that flood maps are continually updated and that anything you download or print may change or be superseded by newer maps. Not every area has been mapped, and the site says some addresses come back as "unmapped." A location outside a high-risk zone can still flood, and it's the U.S. only. So treat the map as a starting point: ask the local floodplain office and an insurance agent before you buy. I haven't run a search on a real address myself.
+
+Look up your own address first. It takes a minute, and the answer might surprise you.`,
+    affiliate_links: [],
+    tags: ["flood","home buying","renting","FEMA","maps","insurance","government","free","risk"],
+    meta_description: "The FEMA Flood Map Service Center is the official free source for flood maps. Type in a U.S. address to see its flood zone and download the map.",
+    editors_note: "❌ No affiliate; a free government tool. Facts are from your screenshot (official public source for NFIP flood hazard information, address search box, Search All Products, announcements, the warning about maps changing) and web search results from msc.fema.gov and FEMA training pages (free of charge, FIRMette printing, interactive map in modernized areas, 'unmapped' results, email subscriptions). I did not open the live site and did not run a search on an address. The URL I used points to msc.fema.gov/portal/home; confirm it is the page you want. The copy says insurance and local advice should come before a buying decision, and gives no insurance advice. Screenshot: cropped your capture to the content (fema-flood-map.png), trimming the blank space on the right and bottom. Dated Dec 12, the earliest open date.",
+  },
+
+  "2026-12-11": {
+    id: 235,
+    date: "2026-12-11",
+    slug: "pet-fbi",
+    headline: "SINCE 1998, A VOLUNTEER-RUN, FREE DATABASE HAS HELPED PEOPLE FIND LOST PETS. IT'S CALLED PET FBI.",
+    subheadline: "Pet FBI is a free nonprofit lost-and-found pet database where you can post a report, search existing ones, and get alerts for possible matches.",
+    site: {
+      name: "Pet FBI",
+      url: "https://petfbi.org/",
+      screenshot: "/assets/issues/pet-fbi.png",
+      category: "Nonprofits / Do-Good",
+      vibe: "One of the original lost-pet databases, still free",
+    },
+    body: `When a pet goes missing, the first hours matter, and the worst thing is not knowing where to post. Pet FBI is a place to post, and to check, for free.
+
+The homepage describes itself as "The Free Database and Information Center For Lost and Found Pets." It's a volunteer-run, registered 501(c)(3) nonprofit that says it was founded in 1998 as one of the first web-based lost and found pet databases.
+
+**What you can do.** You can post a lost or found report to its national database, search existing reports, and sign up for alerts about possible matches. A newer "Automatic Report Matching Dashboard" shows reports that match yours by location, date and animal type, and you can edit or update your report from there. It also has a knowledge base with action plans for lost dogs, lost cats, found pets and other species. It isn't limited to dogs and cats: other kinds of pets can be posted too.
+
+**Who's behind it.** The site says volunteers it calls "Special Agents" get alerts for pets in their areas. It names Lost Dogs of America and Lost Cats of America as partners and says local business sponsors help support it. It covers the United States, Canada, Puerto Rico and the Virgin Islands.
+
+**What it costs.** The page says "Our services are always free of charge." Donations are accepted and described as tax deductible.
+
+**Honest notes:** the homepage gives no count of pets reunited, only that volunteers "help thousands of pet owners each year," which is the site's own claim. A database is only as good as the people who post to it, so don't rely on any single site. If your pet is missing, post in several places, check local shelters in person, and put up flyers. I haven't posted a report myself.
+
+If a neighbor's pet is lost, you can help too: found-pet reports are as useful as lost ones.`,
+    affiliate_links: [],
+    tags: ["pets","lost pets","found pets","nonprofit","dogs","cats","database","free","volunteers"],
+    meta_description: "Pet FBI is a free, volunteer-run nonprofit database for lost and found pets, with alerts, automatic report matching and action plans, serving the U.S. and Canada.",
+    editors_note: "❌ No affiliate; it's a free nonprofit. HEADS-UP, similar picks: this is the fourth lost-pet or pet-help issue in a few months (Petco Love Lost Nov 3, Pet Help Finder Oct 25, Pet Microchip Lookup Aug 28, plus Pongo Fund Aug 26), and Petco Love Lost is the closest match. I added it because you sent it, and the copy stresses that it is one database among several. Facts are from petfbi.org as read Dec 11 (text, stored copy): headline, 1998 founding, 501(c)(3), free, Special Agents, matching dashboard, partners, coverage, no recovery count. Screenshot: cropped your capture (pet-fbi.png) to remove the partial icon bar at the top and the dark edges; the top of the logo is slightly clipped in your original. I have not posted a report. Dated Dec 11 at your request, so Dec 10 is open.",
+  },
+
+  "2026-12-10": {
+    id: 236,
+    date: "2026-12-10",
+    slug: "find-a-grave",
+    headline: "OVER 300 MILLION GRAVES, SEARCHABLE FOR FREE. FIND A GRAVE IS A DATABASE BUILT BY STRANGERS WHO PHOTOGRAPH HEADSTONES.",
+    subheadline: "Find a Grave lets you search for a person, a cemetery or a famous grave, and the whole collection was built by volunteers adding memorials and photos.",
+    site: {
+      name: "Find a Grave",
+      url: "https://www.findagrave.com/",
+      screenshot: "/assets/issues/find-a-grave.png",
+      category: "History / Genealogy",
+      vibe: "The world's biggest crowd-sourced cemetery",
+    },
+    body: `Somewhere there's a headstone with your great-grandmother's name on it, and probably a stranger has already photographed it. That's the idea behind Find a Grave.
+
+The homepage calls it the "World's largest gravesite collection," with "over 300 million memorials created by the community since 1995." (Older figures I found elsewhere were lower, around 210 to 250 million, so the number keeps climbing.)
+
+**How you use it.** The search form takes a first, middle and last name, with optional birth and death years, and a cemetery location. You can also browse cemeteries, or look through lists of famous graves. Each memorial can carry a photo of the headstone, dates, a bio and family links, so you can often hop from one relative to the next buried nearby.
+
+**What you can add.** The homepage invites you to add a memorial, upload photos, transcribe photos, and suggest a famous person. Volunteers also take photo requests, so if the cemetery is across the world, someone nearby may go and photograph a grave for you. You can leave a virtual flower or a note on a memorial.
+
+**What it costs.** Searching is free, and the free site is owned by Ancestry, which bought it in 2013. Ads run on the site, and there's a "Remove Ads" option, but I didn't see the price.
+
+**Honest notes:** this is crowd-sourced, so errors happen. Treat a memorial as a lead and check it against other records before adding it to your family tree. People have also complained that memorials of recently deceased people are sometimes created without the family's knowledge. The site's policy, per Wikipedia, is to remove a memorial or hand over its management at the request of an immediate family member. And the free homepage is ad-heavy, including banners that have nothing to do with graves. I haven't used the site's app or its photo-request feature.
+
+Type in a surname from your own family and see who turns up.`,
+    affiliate_links: [],
+    tags: ["genealogy","history","graves","cemeteries","family history","database","free","ancestry"],
+    meta_description: "Find a Grave is a free, crowd-sourced database of over 300 million memorials. Search by name or cemetery, add photos and discover famous graves.",
+    editors_note: "❌ No affiliate. Free site owned by Ancestry; I found no program and didn't look for one. Facts: your screenshot (World's largest gravesite collection, 300 million memorials since 1995, search form, Add a Memorial / Upload Photos / Transcribe Photos / New Famous, Remove Ads button) plus web search results (Ancestry owns it since 2013; free; family-removal policy per Wikipedia; complaints about memorials for recently deceased people). The WebFetch of findagrave.com itself was refused, so I did not read the homepage text directly. I did not see a price for ad removal, and the copy says so. The 'photo requests by volunteers' feature is from general site knowledge and the 'Transcribe Photos' option; please confirm it exists as described. Sensitive topic, so give it a read. Screenshot: cropped to the top search area (find-a-grave.png) because the lower half has forex and crypto ads; it is a wide banner shape. Dated Dec 10 as you asked; Pet FBI stays on Dec 11.",
   },
 
   "2026-12-09": {
