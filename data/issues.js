@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-13 (237 entries)
+// Rubberneck issues.js — updated through 2026-12-14 (238 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,38 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2026-12-14": {
+    id: 239,
+    date: "2026-12-14",
+    slug: "google-arts-and-culture",
+    headline: "WALK THROUGH A MUSEUM YOU'VE NEVER BEEN TO. GOOGLE ARTS & CULTURE PUTS THOUSANDS OF COLLECTIONS ONLINE.",
+    subheadline: "Google Arts & Culture lets you browse artworks, take virtual museum tours, read stories and play art games, all from one homepage with a button that says 'Click for a surprise.'",
+    site: {
+      name: "Google Arts & Culture",
+      url: "https://artsandculture.google.com/",
+      screenshot: "/assets/issues/google-arts-and-culture.png",
+      category: "Art / Culture",
+      vibe: "A museum with no ticket line",
+    },
+    body: `Most of the world's great art sits in buildings you may never visit. Google Arts & Culture is an attempt to put a big part of it on your screen.
+
+The homepage greets you with a rotating "Explore..." carousel, labelled "Click for a surprise," with panels for places, artists, museums and games. The banner in the screenshot says the project is "Celebrating 15!"
+
+**What's on it.** The site presents material from partner museums and archives. It lets you browse by artist, medium, art movement, historical event, figure and place, and it has a color filter that the page describes as "over 100,000 artworks by color." There are Street View tours of sites such as the Neues Museum and Chichen Itza, 360-degree tours, and editorial stories on themes like "Some new stories."
+
+**Games and experiments.** Under "Play" and "Get creative," the page lists Splash Canvas, Visual Crosswords, Guess the Line and Geo Artwork. A "Culture & Tech" section has machine-learning projects, including one on decoding hieroglyphs with AI and one called "Generating a Groove." The top menu also has Nearby, Favorites and The Lab, and a Culture Weekly email signup.
+
+**Who's behind it.** It's a Google project, and its About link points to Google's Cultural Institute.
+
+**Honest notes:** the partner count isn't consistent on the page. The site's description says "over 2000" museums and archives, while a banner says 3,000+ collections, so I wouldn't quote one number. The page doesn't state a price and I saw no paywall language, but I couldn't confirm what needs a Google sign-in. Some features, like the games, depend on your browser and device. I read a stored copy of the homepage and haven't tried every tour or experiment.
+
+Click the surprise button and see where it lands you.`,
+    affiliate_links: [],
+    tags: ["art","museums","culture","virtual tours","Google","history","games","free","education"],
+    meta_description: "Google Arts & Culture lets you browse artworks, take virtual museum tours, read stories and play art games from museums and archives around the world.",
+    editors_note: "❌ No affiliate. A Google project, free to browse as far as I could tell. Facts are from your screenshot (nav, Celebrating 15!, Explore carousel, Click for a surprise, Get creative, Splash Canvas) and a stored copy of the homepage dated Oct 27 (collections, color filter, Street View tours, games, Culture & Tech, Culture Weekly). The page itself gives two different partner counts (2000+ vs 3,000+), so the copy avoids both. It does not state a price, and the copy says so; confirm it is free before publishing if you want to say 'free'. Not affiliated with Google. Screenshot: cropped your capture (google-arts-and-culture.png) to remove the top nav, which showed your Google account photo, and the partly cut Splash Canvas card at the bottom. Dated Dec 14, the earliest open date.",
   },
 
   "2026-12-13": {
