@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-14 (238 entries)
+// Rubberneck issues.js — updated through 2026-12-15 (239 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,38 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2026-12-15": {
+    id: 240,
+    date: "2026-12-15",
+    slug: "chrome-music-lab",
+    headline: "MAKE A SONG, JAM WITH FRIENDS, DRAW A SOUND. CHROME MUSIC LAB IS A FREE PLAYGROUND FOR HOW MUSIC WORKS.",
+    subheadline: "Chrome Music Lab is a set of free, no-login music experiments from Google's Creative Lab, from a shared piano to a song maker to a tool that turns your voice into a spinning wave.",
+    site: {
+      name: "Chrome Music Lab",
+      url: "https://musiclab.chromeexperiments.com/Experiments",
+      screenshot: "/assets/issues/chrome-music-lab.png",
+      category: "Music / Play",
+      vibe: "A science fair for your ears",
+    },
+    body: `You don't need to read music to understand it. Chrome Music Lab is built on that idea: a grid of small, colorful experiments where you play with sound and see what happens.
+
+Google's Creative Lab launched it in March 2016. Google's own page says it was created "to make learning music more accessible through fun, hands-on experiments," and that teachers use it in classrooms to explore music and its links to science, math and art.
+
+**What's on the page.** The experiments page is a grid of tiles you click. Shared Piano is the big yellow one at the top left. Others in the screenshot include a pixel grid for making songs, a drumming monkey for rhythm, a rainbow 3D spectrogram that shows the shape of sound, a wheel of notes, a shape-drawing experiment and a spinning circle you sing or speak into. Other experiments listed in reviews include Arpeggios, Oscillators, Harmonics, Piano Roll and Chords.
+
+**Two to try first.** Song Maker, added in 2018, is described as a simple way to make a song and share it with a link, with no account needed. Shared Piano, from 2020, lets you play live with other people on a keyboard or MIDI keyboard, with up to 10 people at once and no sign-in or install.
+
+**What it costs and what you need.** Google's FAQ says you don't need to log in; you can just open an experiment and play. It works on phones, tablets and laptops in a browser, and the experiments are built on open web technology such as the Web Audio API. Google says the code for many is open source on GitHub.
+
+**Honest notes:** the experiments page didn't load for me in my automated check, so what I describe comes from your screenshot and Google's own pages and blog posts. Some experiments use your microphone, so allow it only if you want to. Some older posts say Chrome is required, so if one doesn't work, try Chrome. It's playful and educational, not a music course, so it won't replace lessons. I haven't tried every experiment.
+
+Start with Song Maker, make eight bars of something, and send the link to a friend.`,
+    affiliate_links: [],
+    tags: ["music","education","free","Google","experiments","kids","creative","Web Audio","no login"],
+    meta_description: "Chrome Music Lab is a free set of browser experiments from Google Creative Lab for making songs, playing a shared piano and seeing how sound works. No login needed.",
+    editors_note: "❌ No affiliate. Free Google project. Facts: your screenshot (header, tiles including Shared Piano) and Google pages found by search (g.co/musiclab FAQ, Google blog March 2016 launch, Song Maker 2018, Shared Piano 2020 with up to 10 players, Engadget on Shared Piano, a 2022 article listing the experiments). The fetch of the experiments page itself failed (robots.txt unreachable), so I did not read it directly, and the copy says so. I named only tiles I am confident about and did not label the note wheel or pixel grid. The URL I used is your Experiments link. Possible overlap: Musicle (Dec 7) is also a music site, but this is a creation tool, not a game. Not affiliated with Google. Screenshot: cropped your capture (chrome-music-lab.png) to remove the hover link bar and the cut-off row at the bottom. Dated Dec 15, the earliest open date.",
   },
 
   "2026-12-14": {
