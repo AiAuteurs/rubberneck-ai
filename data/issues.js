@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-15 (239 entries)
+// Rubberneck issues.js — updated through 2026-12-17 (241 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,72 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2026-12-17": {
+    id: 242,
+    date: "2026-12-17",
+    slug: "eldercare-locator",
+    headline: "A PARENT NEEDS HELP AT HOME AND YOU LIVE 1,000 MILES AWAY. THIS FEDERAL SITE FINDS THE LOCAL AGENCY THAT CAN HELP.",
+    subheadline: "The Eldercare Locator, run for the U.S. Administration for Community Living, takes any address, city, zip or county and points you to local services for older adults and their families.",
+    site: {
+      name: "Eldercare Locator",
+      url: "https://eldercare.acl.gov/home",
+      screenshot: "/assets/issues/eldercare-locator.png",
+      category: "Free Tools / Resources",
+      vibe: "The front door to help for aging parents",
+    },
+    body: `Nobody teaches you what to do when a parent can no longer manage alone. Who delivers meals? Who helps with a ride to the doctor? Who can give a worn-out caregiver a weekend off? The answers exist, but they're handled by local agencies that are hard to find from the outside, especially if you live in another state.
+
+The Eldercare Locator is the shortcut. The home page has a single box: "Find help in your community by entering a location." Type a street, city, state, zip code or county, and it points you to local resources. Its own description is "a public service of the Administration for Community Living connecting you to services for older adults and their families." The Administration for Community Living is part of the U.S. Department of Health and Human Services.
+
+**What it can point you to.** Listings of the services run by Area Agencies on Aging include meals, home care, transportation, caregiver training and respite care. The current home page also highlights assistive technology help and free guides for older adults and family caregivers, in English and Spanish.
+
+**You can also call.** The number is 1-800-677-1116, and the page lists email too (eldercarelocator@usaging.org). The official contact page says information specialists are on the line from 8 a.m. to 9 p.m. Eastern, Monday through Friday, with Spanish speakers and interpreters for about 150 languages. Outside those hours you can leave a message, which is returned the next business day.
+
+**It's free.** The page doesn't state a price, but the program is a federal public service, and several state and nonprofit directories list it as free. It has been running since 1991, and USAging, the national association of Area Agencies on Aging, administers it. USAging says it gets about 400,000 requests a year.
+
+**Honest notes:** the Locator is a referral service. It points you to the right local agency but doesn't provide care, benefits or money itself. What you get will depend on where you live and which programs have openings or waiting lists. The home page shows a "Chat Online" option, but in the copy I could check the link didn't go to a live chat, so for a person, call. If someone is in danger or being mistreated, call 911 or your local adult protective services, not a directory.
+
+If you have a parent, a neighbor or an older relative far from you, bookmark this one now, before you need it.`,
+    affiliate_links: [],
+    tags: ["aging","seniors","caregiving","free","government","family","resources","helpline","community"],
+    meta_description: "The Eldercare Locator is a free federal service that connects older adults and caregivers to local help: meals, rides, home care and respite. Search by zip code or call 1-800-677-1116.",
+    editors_note: "❌ No affiliate (U.S. government site). Not a product pick. Facts: your screenshot plus the fetched page (a stored copy from Dec 15), the official contact page (eldercare.acl.gov, hours and languages), USAging's own page (400,000 requests a year) and state and nonprofit directories that list it as free. The hours come from the official contact page, which may be older than the home page, so please check them against the live site. The home page copy I could fetch had a Chat Online link that went nowhere, so the copy says to call; check whether chat works for you. A directory also lists text support, which I couldn't confirm, so the copy leaves it out. I cut the 'free' claim down to 'federal public service, listed as free elsewhere' because the page itself doesn't say. Screenshot: cropped your capture (eldercare-locator.png) above the cut-off icon row. Dated Dec 17, the earliest open date.",
+  },
+
+  "2026-12-16": {
+    id: 241,
+    date: "2026-12-16",
+    slug: "lyria-4",
+    headline: "HUM A MELODY, GET A SONG, THEN REWRITE JUST THE SECOND VERSE. GOOGLE'S NEW AI MUSIC MODEL, LYRIA 4, WAS RELEASED THIS WEEK.",
+    subheadline: "Lyria 4 is Google DeepMind's newest music model: it plans a song first, accepts your own recordings, and lets you edit sections or instruments without starting over.",
+    site: {
+      name: "Lyria 4",
+      url: "https://deepmind.google/models/lyria/",
+      screenshot: "/assets/issues/lyria-4.png",
+      category: "AI / Music",
+      vibe: "An AI band you can give notes to",
+    },
+    body: `Most AI music tools work like a slot machine: type a prompt, pull the lever, hope you like the result, and if you don't, pull again. Lyria 4 is Google DeepMind's attempt to change that.
+
+The page's headline promise is "Deep musical understanding. Exceptional editing and sound." Google announced the model on December 15, 2026, calling it its newest music model, "designed to work like a collaborator in the studio."
+
+**What's new, as Google describes it.** The model plans a song before it plays a note: an outline of tempo, style and lyrics, for tracks up to five minutes. You can add your own audio as a reference, such as layering onto a clip or turning a hummed melody into an instrument. And you can edit afterward, reworking one section, genre or stem (for example swapping an instrument or rewriting a verse) without regenerating the whole song.
+
+**The specs reported so far.** Coverage of the launch says tracks run from about 45 seconds to five minutes in 48 kHz stereo. Hummed melodies work in Flow Music, while the developer API takes instrumental clips.
+
+**Where to try it.** The page has two buttons: Try in Google Flow Music and Try in Google AI Studio. Google says it's also in the Gemini API and rolling out in the Gemini app for eligible Google AI subscribers.
+
+**What it costs.** The page doesn't give prices. Launch coverage reports that the developer API is paid-only at about $0.10 per request, with each generation or edit counted separately. I couldn't confirm what Flow Music or the Gemini app charge.
+
+**Honest notes:** this model is brand new, and nearly all the details come from Google's announcement and early press coverage, so expect them to change. Google's own model card says only that it was trained on audio data, with no detail on which recordings, which is a question many musicians are asking about AI music generally. Google says it's still improving areas such as dense mixes and fine mixing. I haven't used Lyria 4 myself, so I can't say how the songs sound, and I can't say what the licensing terms are for using the results commercially. Read those before you put one in a film, an ad or anything you sell.
+
+If you make music or film, try one hummed idea and see how far it goes.`,
+    affiliate_links: [],
+    tags: ["AI","music","Google DeepMind","Lyria","generative audio","songwriting","editing","new release"],
+    meta_description: "Lyria 4 is Google DeepMind's new AI music model. It plans songs, works from your own audio and lets you edit sections and stems. Try it in Flow Music or AI Studio.",
+    editors_note: "❌ No affiliate. Google DeepMind product, timely: Lyria 4 launched Dec 15, 2026. Facts: your screenshot (headline, tagline, Flow Music and AI Studio buttons) plus the Google blog post, model card, a DeepMind post on X and launch coverage (Mubert, Unite.ai, Xenospectrum, AlphaSignal, Pasquale Pillitteri). The WebFetch copy of the Lyria page was a stored copy from before the launch and described Lyria 3.5, so I did not use it; the live page in your screenshot shows Lyria 4. Price ($0.10 per request, paid API only) and the 45-second to 5-minute and 48 kHz details come from press coverage, not the page, and the copy labels them that way. I did not confirm Flow Music pricing, whether tracks carry SynthID watermarks (the older Lyria page said so), or commercial-use terms. Since you make AI films, this one is close to your own work, but no disclosure is needed because you have no affiliation with Google that I know of. Check the copy once because the facts are one day old. Screenshot: cropped your capture (lyria-4.png) to remove the dark edges. Dated Dec 16, the earliest open date.",
   },
 
   "2026-12-15": {
