@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-18 (242 entries)
+// Rubberneck issues.js — updated through 2026-12-19 (243 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,36 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2026-12-19": {
+    id: 244,
+    date: "2026-12-19",
+    slug: "pawboost",
+    headline: "YOUR DOG IS MISSING AT 9 P.M. POST IT HERE AND IT GOES OUT TO LOCAL FACEBOOK PAGES AND EMAIL LISTS WITHIN MINUTES. KNOW WHAT'S FREE FIRST.",
+    subheadline: "PawBoost is a lost-and-found pet service that spreads your listing through local Facebook pages, email alerts and a searchable database. The basic alert is free; the paid boosts are optional.",
+    site: {
+      name: "PawBoost",
+      url: "https://www.pawboost.com/",
+      screenshot: "/assets/issues/pawboost.png",
+      category: "Free Tools / Pets",
+      vibe: "An AMBER Alert for lost pets, with an upsell",
+    },
+    body: `When a pet goes missing, the first few hours matter, and most of us don't know where to post. PawBoost is built for that moment. The home page headline is "Find and Report Lost & Found Pets," and the form is right there: pick "I Lost My Pet" or "I Found A Stray Pet," add a name, the nearest address where the pet was last seen, an email and a password.
+
+**What happens after you post.** The site says it alerts local communities on Facebook and Nextdoor, emails nearby pet lovers it calls the Rescue Squad, lists your pet in its lost-and-found database, and gives you a printable flyer with a QR code. The home page says "Alerting the Rescue Squad is FREE for pet owners."
+
+**What's optional.** The site also offers ways to boost an alert with Facebook Ads, Instagram Ads and a Featured Pet listing. The home page gives no prices for any of these. In its public replies to reviewers, PawBoost says adding a pet is free, which includes the post to your area's lost-pets Facebook page, the local emails, a flyer and the database listing, and that turning the post into a paid ad is optional.
+
+**The numbers are the company's own.** The page shows a counter of 2,380,397 pets reunited, a 5.5M+ Facebook and Nextdoor follower network, 2.2M+ email subscribers and 2,000+ pets added daily. It has been around since 2014. I couldn't verify these independently, and PawBoost can't know how many reunions it actually caused, only how many people reported one.
+
+**Honest notes:** the free alert is real, but the business makes its money on the paid boosts, and some reviewers on Trustpilot say they didn't realize that and felt pushed to pay. One review mentions paying about $70 and another mentions $49 for an extension, and PawBoost's replies say the services were optional. I couldn't confirm current prices, so check the price before you pay for anything. Reviews are mixed, with many people crediting it and others angry about the paid add-ons. It doesn't replace the basics: call local shelters, check microchip registries and put up flyers where the pet was last seen. A listing also needs an account with a password.
+
+If your pet goes missing, post a free alert, keep a close eye on what the page asks you to buy, and use it alongside the databases and the neighborhood work.`,
+    affiliate_links: [],
+    tags: ["pets","lost pets","found pets","free","Facebook","community","alerts","dogs","cats"],
+    meta_description: "PawBoost spreads free lost and found pet alerts to local Facebook pages, email lists and a database. Here's what's free, what's paid and what to know before you pay.",
+    editors_note: "❌ No affiliate. HEADS-UP, similar picks: this is the sixth lost-pet or pet-help issue in a few months (Petco Love Lost Nov 3, Pet FBI Dec 11, Human Animal Support Services Dec 18, plus Pet Help Finder, Pet Microchip Lookup and Pongo Fund). Pet FBI and Petco Love Lost are the closest, since all three are lost-pet databases. I added it because you sent it, so consider moving it later. It's also the only one of those run by a company that sells upgrades, so the copy says that plainly. Facts: your screenshot, the fetched home page (a stored copy, so prices and counts may differ), PawBoost's FAQ blog, its App Store listing, and Trustpilot reviews and PawBoost's replies. The claimed numbers are the company's own. I did not confirm current prices; the $49 and $70 figures come from individual reviewers and are given as such. I did not post a report. Screenshot: cropped your capture (pawboost.png), only trimming the bottom edge; the phone image at the bottom is cut off in your capture and the nav's last item is slightly clipped. Dated Dec 19, the earliest open date.",
   },
 
   "2026-12-18": {
