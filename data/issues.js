@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-17 (241 entries)
+// Rubberneck issues.js — updated through 2026-12-18 (242 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,40 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2026-12-18": {
+    id: 243,
+    date: "2026-12-18",
+    slug: "human-animal-support-services",
+    headline: "WHAT IF THE ANIMAL SHELTER'S JOB WAS TO KEEP YOUR PET AT HOME? A NATIONAL PROJECT IS TRYING IT.",
+    subheadline: "Human Animal Support Services helps shelters help families keep their pets, find lost ones, and rehome without a shelter stay, and shares its playbook and tools free to read.",
+    site: {
+      name: "Human Animal Support Services",
+      url: "https://www.humananimalsupportservices.org/",
+      screenshot: "/assets/issues/human-animal-support-services.png",
+      category: "Nonprofits / Pets",
+      vibe: "A shelter that works to keep pets out of the shelter",
+    },
+    body: `Most people picture an animal shelter as the place a pet goes when something has gone wrong. Human Animal Support Services, or HASS, starts from a different idea: if the family can get a bag of pet food, a vet visit or a little help with rent, the pet may never need to leave home.
+
+The site's own headline is "A Community-First Movement to Serve People & Pets Equally." HASS is a project of Austin Pets Alive!, and it describes its job as giving private and municipal shelters data, education and tools for what it calls a community-centric model. The stated aim is to move shelters from being the first and only line of defense to being the center of a wider network of support, so that pets and people stay together.
+
+**Four pathways.** The site organizes the work into Pet Support Services (community help for pets and people in need), Lost Pet Reunification, Supported Self-Rehoming (helping people rehome a pet without it entering a shelter) and Intake-to-Placement (taking animals in and placing them in the best available setting).
+
+**The Resource Center.** This is the practical part. It holds the HASS Playbook, which walks through the four pathways, plus digital tools including a budget calculator, an eviction calculator, a legislative tracker and a benchmark tool, and guides on topics like government communications and piloting programs.
+
+**Who it's really for.** This is mostly a site for shelters and animal welfare organizations. The page lists around 20 partners, including LA Animal Services, Dallas Animal Services and San Diego Humane Society, and has a Become a Partner link. The footer credits Maddie's Fund, PEDIGREE Foundation, The Rachael Ray Foundation and PetSmart Charities as funders. Maddie's Fund says the pilot supported 23 shelters across 16 states.
+
+**If you're a pet owner who needs help,** the site points to pets.findhelp.com, which it calls a HASS platform for finding local pet support. Pet owners may find that more useful than the rest of the site.
+
+**Honest notes:** HASS is a model and a toolkit, not a service you call. The page gives no outcome statistics, such as animals kept in homes, and its stories are individual examples. The page doesn't say whether everything in the Resource Center is free. The approach has critics too: PETA has published a sheet arguing it is a gimmick that boosts shelters' live-release statistics. I'm reporting that criticism as theirs, not as established fact.
+
+If you work with or volunteer at a shelter, or just want to see the idea behind the shelters that now run food pantries and keep-pets-home programs, start with the Playbook.`,
+    affiliate_links: [],
+    tags: ["pets","animal shelters","nonprofit","community","pet support","keeping families together","free resources","animal welfare"],
+    meta_description: "Human Animal Support Services helps animal shelters keep pets and people together, with a free-to-read playbook, tools and a pet-help finder. See how the community-first model works.",
+    editors_note: "❌ No affiliate (nonprofit). Facts: your screenshot plus the fetched page (a stored copy, so the live page may differ), Maddie's Fund's HASS page (23 shelters in 16 states), and a PETA info sheet for the critic's view. Two things you may want to weigh: (1) the audience is mostly shelters, not pet owners, so the copy sends owners to pets.findhelp.com, which the page lists but I did not open; (2) this is the third pet-related pick lately (Pet FBI on Dec 11, Pongo Fund in August), though the angle is different, so you may want to push it later. The page didn't say if the Resource Center is free, and I had no pricing, so the copy says that plainly. I included the PETA criticism once, attributed, to stay even-handed; delete that sentence if you'd rather not. Screenshot: cropped your capture (human-animal-support-services.png), only trimming the bottom edge. The slider arrows at the sides are the site's own. Dated Dec 18, the earliest open date.",
   },
 
   "2026-12-17": {
