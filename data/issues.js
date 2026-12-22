@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-19 (243 entries)
+// Rubberneck issues.js — updated through 2026-12-23 (247 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,132 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2026-12-23": {
+    id: 248,
+    date: "2026-12-23",
+    slug: "will-it-fit",
+    headline: "YOU FOUND A DRESSER 45 MINUTES AWAY FOR $40. WILL IT FIT IN YOUR CAR? CHECK BEFORE YOU DRIVE.",
+    subheadline: "Will It Fit? is a free tool where you type in an item's length, width and height, pick your car, and it says whether it fits, doesn't, or fits with overhang.",
+    site: {
+      name: "Will It Fit?",
+      url: "https://willitfitinmycar.net/",
+      screenshot: "/assets/issues/will-it-fit.png",
+      category: "Free Tools",
+      vibe: "A tape measure for your trunk",
+    },
+    body: `Anyone who has bought a couch, a TV or a bookshelf from a stranger knows the sinking feeling at the curb: it's not going in. Will It Fit? is a small web tool built to answer that question before you leave the house.
+
+**How it works.** The page asks for the item (a name like "desk" or "TV," plus length, width and height in inches) and your vehicle's make, model and year. Two checkboxes matter: "Seats folded down (maximum cargo space)," which is on by default, and "Allow overhang out the back (e.g., with hatch/tailgate open)." Press "Check if it fits!" and the site says whether the item fits, won't fit, or fits with overhang. Its FAQ says overhang is capped at 24 inches.
+
+**It's free and there's no login.** The page says so in its badges, and the site says there is no subscription. It may show ads. The site describes itself as a small independent project and doesn't name a company or person behind it.
+
+**Where the car data comes from.** The page says cargo dimensions come from manufacturer specifications and verified user submissions. There's an "Add Your Car" button for sending in a vehicle's cargo measurements, and the FAQ says submissions are reviewed before they're added.
+
+**Who it's for.** The page pitches it to Facebook Marketplace and Craigslist buyers, people moving apartments who want to know what they can haul versus what needs a rental truck, and thrift and estate-sale shoppers checking dimensions in the store.
+
+**Honest notes:** the site's own disclaimer says it makes no guarantees of accuracy and that real cargo space varies by trim, options and loading, so verify physically before you transport anything. I couldn't confirm the "Most Up-to-Date Vehicle Database" badge or how many cars it covers. I also haven't run it for a specific car, so I can't say how accurate the answers are. The privacy policy says the database is stored in your browser, which sits oddly with the claim that submissions go to reviewers, and the page doesn't say how a submission reaches them. For big items, a general tip from other fit-check sites applies: the hatch or door opening is often smaller than the cargo area behind it, so measure the opening too. Secure anything that overhangs with straps, and use a red flag if your local rules require one.
+
+Before you buy the next big thing off the internet, spend two minutes with a tape measure and this page.`,
+    affiliate_links: [],
+    tags: ["free tools","cars","moving","furniture","Facebook Marketplace","Craigslist","measurements","shopping","calculator"],
+    meta_description: "Will It Fit? is a free tool that checks whether a dresser, TV or couch fits in your car's cargo space. Enter the size and your vehicle, with seats up or down.",
+    editors_note: "❌ No affiliate, and no operator named on the site, so I couldn't check for one. Facts: your screenshot (inputs, badges, the three user groups) and the fetched page (a stored copy; the FAQ's 24-inch overhang cap, the data-source claim, the disclaimer, the privacy note). The 'opening is smaller than the cargo area' tip is a general point from other fit-check sites (itemfits.com), and the copy says so. I did not run the tool for any vehicle, so accuracy is unverified. The page says 'Most Up-to-Date Vehicle Database' and I could not check that, and it contradicts itself a little: reviewed submissions vs. a database kept only in your browser. The copy says both and doesn't pick one. Screenshot: cropped your capture (will-it-fit.png) to the title, badges and the tool card, and left out the lower marketing cards and the floating Add Your Car button. Dated Dec 23, the earliest open date.",
+  },
+
+  "2026-12-22": {
+    id: 247,
+    date: "2026-12-22",
+    slug: "shazam",
+    headline: "YOU HEARD IT IN A CAFE, A SHOW OR A STORE. FOR ABOUT TEN SECONDS, THEN IT'S GONE. SHAZAM NAMES THE SONG.",
+    subheadline: "Shazam is the music-identification app Apple bought in 2018. Its website shows what people are finding right now, with charts by country and city, concerts and links to the app.",
+    site: {
+      name: "Shazam",
+      url: "https://www.shazam.com/",
+      screenshot: "/assets/issues/shazam.png",
+      category: "Music / Discovery",
+      vibe: "Name that tune, on the spot",
+    },
+    body: `Most of us have had the moment: a song comes on in a shop or a movie and you need to know what it is before it ends. Shazam is the app that made that a one-tap problem, and it's been doing it since the early days of the App Store.
+
+**The website.** The home page is a live window into what other people are finding. Its headline reads "What people are finding with Shazam right now," marked as updated weekly, and shows rotating lists such as music heard on screen in TV, film and cultural moments, plus artists on the move. The nav links to charts (Top 200 and Top 50 by country and city, plus a viral chart), concerts in the United States, radio spins and music insights, and links to the app. Song and artist pages link out to Apple Music. The page itself says you can "Identify the music playing around you" with the free app.
+
+**How it works.** The app listens through your device's microphone for a few seconds and turns the sound into an audio fingerprint, a compact pattern of the song, which it matches against a large database. A 2021 report said the fingerprint is generated on your device, with no audio uploaded to servers at that stage. You can also ask Siri on an Apple device.
+
+**Who owns it.** Shazam was founded in London in 1999 and has been owned by Apple since 2018. The footer of the site credits Apple. At the time of the sale, Apple said the app would become ad-free for all users and reported about 20 million identifications a day. By 2021 the figure had passed one billion a month.
+
+**Honest notes:** the website is a showcase and the app is the real product, so the site won't identify a song for you. I didn't test the app or the site's charts myself. The home page doesn't say whether every feature is free, though it calls the app free, and it gives no overall user numbers: the usage figures above come from Apple's 2018 announcement and 2021 reports, which are old. The site is built around Apple Music, so if you use another service, the links will send you to Apple's catalogue. Chart and concert listings vary by country.
+
+Next time a song stops you in your tracks, tap and find out. And if you play music in public, it's worth knowing the app can name your tracks too.`,
+    affiliate_links: [],
+    tags: ["music","discovery","Apple","app","free","charts","song identification","concerts"],
+    meta_description: "Shazam names the song playing around you in seconds. Its website shows what people are finding right now, with charts by country and city, concerts and the free app.",
+    editors_note: "❌ No affiliate. HEADS-UP, similar picks: music has come up a lot lately (WhoSampled Dec 20, Lyria 4 Dec 16, Chrome Music Lab Dec 15, Musicle Dec 7). This is also a very well-known brand, so it is a less 'discovery' pick than most of the run; you may want to push it later or swap it. Facts: your screenshot (nav, 'Updated weekly', headline), the fetched home page (a stored copy; Apple copyright in the footer, charts, concerts, 'free app'), Apple's 2018 press release (acquisition, 20 million a day, ad-free), AppleInsider and iDownloadBlog (one billion a month, 2021; on-device fingerprint), Wikipedia (1999 founding, 10-second sample). I did not test the app or the charts. The 2018 and 2021 figures are old and are labelled that way. Screenshot: cropped your capture (shazam.png) to the logo, the first nav items and the headline. I left out the right-hand carousel because it shows an album cover and artist photos. Dated Dec 22, the earliest open date.",
+  },
+
+  "2026-12-21": {
+    id: 246,
+    date: "2026-12-21",
+    slug: "aqicn",
+    headline: "THE AIR OUTSIDE YOUR WINDOW HAS A NUMBER. THIS MAP SHOWS IT FOR MORE THAN 100 COUNTRIES, RUN ON A SHOESTRING.",
+    subheadline: "The World Air Quality Index project (aqicn.org) puts real-time air pollution readings from monitoring stations around the world on one map, with a forecast and the data behind each reading.",
+    site: {
+      name: "World Air Quality Index (aqicn.org)",
+      url: "https://aqicn.org/",
+      screenshot: "/assets/issues/aqicn.png",
+      category: "Free Tools / Environment",
+      vibe: "A weather report for what you're breathing",
+    },
+    body: `Everyone checks the weather. Far fewer people check the air, until a smoky week or a bad-haze morning makes them wonder. The World Air Quality Index project, at aqicn.org, is a free map and set of city pages built to answer that.
+
+Each city page shows one big number, the Air Quality Index, with a color and a label such as Good or Unhealthy for Sensitive Groups. Underneath it, charts break out the main pollutants, including fine particles (PM2.5), ozone and nitrogen dioxide, with the current reading plus the last two days' minimum and maximum. Weather readings sit below that, and there's a six-day air quality forecast further down the page. The page says it converts pollutant values to the US EPA AQI standard, so readings are comparable from place to place.
+
+**Where the numbers come from.** The project says it covers more than 100 countries and more than 500,000 monitoring stations. Its about page says the data historically came from official monitors run by each country's environmental protection agency, and the source list includes government centers in cities like Beijing and Shanghai and U.S. embassy monitors. Newer, cheaper sensors can also be published on the map, and anyone can publish data for free by providing a feed. The project also sells its own do-it-yourself monitors, which feed the map.
+
+**Developers and tinkerers.** There's an API for station data (you register for a token), a historical data platform, widgets and apps. I didn't read the API terms or limits, so check them before building on it.
+
+**Run on a budget.** The project says it runs on limited resources, with hosting and infrastructure costing roughly $500 a month while serving several million API requests a day. The site shows ads, and it sells masks, purifiers and monitors.
+
+**Honest notes:** the site's own usage notice says the data is unvalidated when published and can be changed without notice, and it says the project isn't liable for losses from using it. Readings come from the nearest station, which may not be near you. Because cheaper sensors can be on the map, what you see for your neighborhood may be less precise than an official monitor. The forecast page doesn't explain how forecasts are produced. This is a good guide for deciding whether to open a window or take a run, and not a substitute for medical advice. If you have asthma or heart or lung disease, talk to your doctor about what AQI level should change your plans.
+
+Look up your own city before you need it. Then check it the next time the sky looks strange.`,
+    affiliate_links: [],
+    tags: ["air quality","pollution","AQI","health","free","maps","data","environment","API"],
+    meta_description: "The World Air Quality Index project maps real-time air pollution from stations in more than 100 countries, with forecasts and a free API. Check your city's AQI.",
+    editors_note: "❌ No affiliate. The site sells masks, purifiers and its own monitors, so there could be an opportunity, but I did not look. Facts: your screenshot (city page, AQI, pollutant charts, forecast bar, map), the fetched home page (a stored copy; Usage Notice, 100+ countries, sources), the project's About and Contact page (500,000+ stations, about $500 a month for hosting, official EPA data), and its publishing guide (free to publish, cheaper sensors allowed). The 'more than 500,000 stations' figure is the site's own. I did not use the API or compare readings with another source. The crop (aqicn.png) keeps only the AQI panel and the map. I left out the ad strip, the nav bar and the pop-up that offered to switch to a Bangkok reading (it used your location). The page in your screenshot defaulted to North Hollywood, Los Angeles, so you may want a different city: if you'd like one, send me a new capture of the same page. Dated Dec 21, the earliest open date.",
+  },
+
+  "2026-12-20": {
+    id: 245,
+    date: "2026-12-20",
+    slug: "whosampled",
+    headline: "THAT BEAT YOU LOVE WAS PROBABLY SOMEONE ELSE'S FIRST. THIS SITE TRACES IT BACK.",
+    subheadline: "WhoSampled maps the connections between songs: who sampled whom, who covered what, and who remixed it. Spotify bought it in 2025.",
+    site: {
+      name: "WhoSampled",
+      url: "https://www.whosampled.com/",
+      screenshot: "/assets/issues/whosampled.png",
+      category: "Music / Discovery",
+      vibe: "The family tree of every song you love",
+    },
+    body: `You hear a track and a drum break or a bassline hits you like you've heard it before. You have, in another song, often decades older. WhoSampled exists to answer exactly that.
+
+The home page promises to help you "Discover Music through Samples, Cover Songs and Remixes." It says the database connects over 1,417,000 songs and 444,000 artists, from hip-hop, rap and R&B through electronic, rock, pop, soul, funk, reggae, jazz and classical. Search a track, artist, movie or TV show and you get the songs it sampled, the songs that sampled it, and the covers and remixes around it.
+
+**Who builds it.** The page says its verified content comes from a community of over 44,000 contributors, who earn points the site calls Cred. Wikipedia describes the database as user-generated and reviewed by moderators before it goes live.
+
+**Try it.** Look up a song you know well and follow the chain back. The site has a Six Degrees tool that links two artists through their samples, though I haven't tested it myself. There's also a free mobile app that can scan your Spotify or Apple Music library for samples, covers and remixes.
+
+**Who owns it.** WhoSampled was founded in London in 2008 by Nadav Poraz. In November 2025, Spotify acquired the community-run database, and TechCrunch reports the deal covered both the team and the database. Spotify says WhoSampled will keep running, and it plans to use the data in a feature called SongDNA. Coverage of the deal reports that display ads and subscription fees were removed.
+
+**Honest notes:** the entries are written by volunteers, so they can be wrong or missing, especially for obscure tracks. The counts on the page are the site's own. A sample showing up here is not a legal ruling on whether it was cleared. Playing full tracks in the app needs your own Spotify Premium or Apple Music subscription, per the app listing. I haven't verified whether Spotify has changed anything on the site since the acquisition, so look at the live page.
+
+If you love a song, run it through WhoSampled and see what it was built from.`,
+    affiliate_links: [],
+    tags: ["music","samples","hip-hop","cover songs","remixes","discovery","database","free","Spotify"],
+    meta_description: "WhoSampled traces samples, covers and remixes across more than a million songs. Look up any track to see what it borrowed from and who borrowed from it.",
+    editors_note: "❌ No affiliate. HEADS-UP, similar picks: music has come up a lot lately (Musicle Dec 7, Chrome Music Lab Dec 15, Lyria 4 Dec 16), though this one is a reference database, not a game or a tool for making music. Facts: your screenshot (1,417,000 songs, 444,000 artists, 44,000 contributors, nav items, 'Cred') plus TechCrunch, Complex, Wikipedia and the App Store listing. The WebFetch copy of the home page was old (it showed 315,000 songs and 110,000 artists), so I did not use its numbers; the copy uses your screenshot's figures. The 'no ads, no subscription fees' detail is from launch coverage of the Spotify deal and I did not check the live site, so please look at it. I did not test Six Degrees or the app. I left out your screenshot's song list and album covers, so the crop (whosampled.png) keeps only the top of the page. Dated Dec 20, the earliest open date.",
   },
 
   "2026-12-19": {
