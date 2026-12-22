@@ -1,4 +1,4 @@
-// Rubberneck issues.js — updated through 2026-12-23 (247 entries)
+// Rubberneck issues.js — updated through 2027-01-03 (258 entries)
 // RUBBERNECK.AI — Issue Data
 // ─────────────────────────────────────────────────────────────────
 // Add new issues here. Key = YYYY-MM-DD (Eastern Time).
@@ -3788,6 +3788,346 @@ Next time you need a header and have nothing, start here.`,
     tags: ["design", "backgrounds", "wallpapers", "tools", "creative", "web", "blogging"],
     meta_description: "Cool Backgrounds is a collection of tools for generating backgrounds from triangles, particles, gradients, topography, and photos, for blog headers, social banners, and wallpapers.",
     editors_note: "⚠️ No affiliate checked, and the page states no pricing or licensing terms, so the copy never calls it 'free' and tells readers to check each tool's terms and Unsplash's license for commercial use. Everything in the copy comes from the site's own pages: the five tools, the color pages, the origin story, the colophon credits, the use cases, the side-project family, and the languages. The site's share text credits its design to @moeamaya, and its footer calls it 'a Visual project, a generative design tool'; I did not name a person in the copy. It is an older site (© 2017–2026). I did not try the tools. Screenshot tip: the homepage hero or a Trianglify or Gradient Topography result. A creative, visual change of pace after the helps-people run.",
+  },
+
+  "2027-01-01": {
+    id: 257,
+    date: "2027-01-01",
+    slug: "the-deep-sea",
+    headline: "START THE YEAR BY GOING DOWN. SCROLL FROM THE OCEAN SURFACE TO THE DEEPEST POINT ON EARTH, PAST EVERYTHING THAT LIVES AT EACH DEPTH.",
+    subheadline: "The Deep Sea by Neal Agarwal turns your scroll wheel into a descent: a manatee at the top, a submarine at the bottom, and a long dark stretch of strange animals in between.",
+    site: {
+      name: "The Deep Sea (neal.fun)",
+      url: "https://neal.fun/deep-sea/",
+      screenshot: "/assets/issues/the-deep-sea.png",
+      category: "Interactive / Science",
+      vibe: "A very long scroll with nothing to buy",
+    },
+    body: `You start at the surface. You scroll. A depth counter in meters ticks up, the blue gets darker, and a new animal appears every so often, labeled with its name. In your screenshot you're 43 meters down and still among manatees, clownfish, a polar bear, striped bass and staghorn coral. That's the easy part of the ocean.
+
+**What it is.** The Deep Sea is one page by Neal Agarwal, the developer behind neal.fun. Coverage at the time of its launch in December 2019 described it as a scroll through the ocean's depths, with creatures shown at the depths where they live. Boing Boing says it also stops to mark things like a depth that matches the height of Mount Everest. The page's own text mentions the Titanic's resting place at 3,800 meters, the deepest dive by a mammal, and the Trieste submarine, which carried the first people to the bottom of the Challenger Deep. One write-up puts that bottom at 10,924 meters, which is nearly seven miles.
+
+**Why scroll it.** Most people know the ocean is deep. This page makes the number take time. Each stretch of empty water is the point. The animals get stranger the further you go, and the long gaps between them are how you feel the distance.
+
+**How to use it.** Forum posts say there's no signup, and your screenshot shows no ads or paywall. I haven't checked how it behaves on a phone, but Long Now's write-up suggests one, because the scroll goes in, not just across. Give it ten minutes and a quiet room.
+
+**Honest notes:** this site is part of neal.fun, which we featured on April 26, but that issue covered the collection, not this page. I didn't scroll to the bottom myself, so everything past the first few dozen meters comes from the page's text and press coverage. It's a visualization, not a scientific reference, so use a proper source if you need a fact for a paper.
+
+Happy New Year. Scroll down.`,
+    affiliate_links: [],
+    tags: ["ocean","deep sea","Neal Agarwal","neal.fun","interactive","science","education","scroll","free"],
+    meta_description: "The Deep Sea by Neal Agarwal is an interactive scroll from the ocean surface down to the Challenger Deep, showing the animals that live at each depth. No signup.",
+    editors_note: "❌ No affiliate. Free site. HEADS-UP, same creator: neal.fun ran Apr 26 (the collection, no screenshot yet, per the data). This is a different page and it's a strong, shareable scroll, so I kept it, but it is the second neal.fun pick. Fits a New Year's Day 'start the year with a deep breath' theme. Facts: neal.fun/deep-sea text via search (Titanic 3,800 m, Trieste, Challenger Deep), Creative Bloq, Boing Boing, Flowing Data, Long Now, Deeper Blue (10,924 m figure) and the launch tweet date (Dec 2, 2019) via Nerdist. Your screenshot shows 43 meters, manatee, polar bear, striped bass, staghorn coral, clownfish, blue tang. I did not scroll the page myself. Screenshot: the file name the entry expects is the-deep-sea.png.",
+  },
+
+  "2027-01-02": {
+    id: 258,
+    date: "2027-01-02",
+    slug: "quick-draw",
+    headline: "DRAW A SANDWICH. A NEURAL NETWORK WILL TRY TO GUESS WHAT IT IS. YOUR BAD DOODLE ALSO BECOMES PART OF THE WORLD'S LARGEST PUBLIC DOODLE DATASET.",
+    subheadline: "Quick, Draw! is a Google AI Experiment: you get a word, you sketch it, and an AI tries to recognize your drawing before you finish.",
+    site: {
+      name: "Quick, Draw! (Google)",
+      url: "https://quickdraw.withgoogle.com/",
+      screenshot: "/assets/issues/quick-draw.png",
+      category: "Games / AI",
+      vibe: "The AI is guessing. You are the training data.",
+    },
+    body: `The page asks a plain question: can a neural network learn to recognize doodling? You press Let's Draw, get a word to draw, and start sketching. The AI watches the lines and guesses what you mean as you go.
+
+**What it is.** Quick, Draw! is a Google AI Experiment, and the page says it's made with some friends from Google. Wikipedia describes it as an online game where a neural network tries to identify what you've drawn. The page also says your drawings go into what it calls the world's largest doodling data set, shared publicly for machine learning research.
+
+**The dataset.** That part is real, and it's large. Google's Quick Draw Dataset is a collection of 50 million drawings across 345 categories, contributed by players. It's released under a Creative Commons license, and developers and researchers have used it for things like sketch recognition. Google's research blog notes the game had produced far more drawings than were released, around 800 million at the time of that post. The data page says over 15 million players have contributed, but that number is from an old post.
+
+**Why it's fun.** Because the AI is guessing, you end up drawing for a machine instead of for a person, and it exposes how differently people draw the same thing. Google's own research blog says that analysis of over 115,000 shoe drawings showed one sneaker-like style dominated, which taught the network to recognize only that kind of shoe. It's a clean small lesson in how bias gets into data.
+
+**Honest notes:** the site is a few years old, and I can't say how active it is now, or whether the AI is the same one that launched. Playing means your doodles go into a public dataset, which the page says up front. Draw nothing you wouldn't want in an open dataset. I didn't play a round, so I can't speak to the game's pacing.
+
+Start the year with something that doesn't matter and is still a little bit clever.`,
+    affiliate_links: [],
+    tags: ["AI","Google","game","neural network","doodle","dataset","machine learning","drawing","free"],
+    meta_description: "Quick, Draw! is a free Google AI Experiment where a neural network tries to guess your doodles. The drawings feed a public dataset of 50 million sketches.",
+    editors_note: "❌ No affiliate. Free Google experiment. HEADS-UP, similar picks: third Google project in two weeks (Year in Search Dec 29, Chrome Music Lab Dec 15) and the AI theme appears in Lyria 4 (Dec 16). Facts: your screenshot (the landing page text), the Quick Draw dataset README and TensorFlow catalog (50 million drawings, 345 categories), the Quick, Draw! data page (15 million players; I'd treat it as old), Google Research blog Aug 2017 (800 million drawings, 115,000 shoe drawings), Wikipedia and TechCrunch. License is from the dataset repository (CC BY 4.0). I did not play it. I did not state how long you get per drawing, because I couldn't confirm it from sources. Screenshot: the landing page is fine, but the footer shows 'This is an A.I. Experiment' and Google logos, which is fine to keep. File name: quick-draw.png.",
+  },
+
+  "2027-01-03": {
+    id: 259,
+    date: "2027-01-03",
+    slug: "nasas-eyes",
+    headline: "YOU CAN FLY ALONG WITH A MARS ROVER'S DESCENT, TRACK 30,000 ASTEROIDS AND VISIT EXOPLANETS, ALL IN YOUR BROWSER. NASA BUILT IT. IT'S FREE.",
+    subheadline: "NASA's Eyes is a set of real-time 3D web apps for exploring Earth, the solar system, nearby asteroids and exoplanets, using real NASA data.",
+    site: {
+      name: "NASA's Eyes",
+      url: "https://science.nasa.gov/eyes/",
+      screenshot: "/assets/issues/nasas-eyes.png",
+      category: "Space / Science",
+      vibe: "A spacecraft that runs in a browser tab",
+    },
+    body: `The NASA's Eyes page describes itself as a way to experience Earth, our solar system, nearby asteroids, the universe and the spacecraft exploring them, with real-time 3D web-based apps. In your screenshot the hero is a Perseverance descent animation: the rover under its backshell, with a countdown to touchdown. That's the tone of the whole thing.
+
+**What's in it.** The page lists four apps: Eyes on the Solar System, Eyes on Asteroids, Eyes on the Earth and Eyes on Exoplanets. NASA's descriptions say you can fast-forward or rewind the solar system from 1950 to 2050 with past and future NASA missions, and track more than 30,000 asteroids near Earth's orbit, including the next five closest approaches. The Earth app shows satellites and satellite data, and the Exoplanets app takes you outside the solar system. A NASA page for the software also says it covers hundreds of planets and moons and more than 170 real NASA missions. The updates page lists a big Exoplanets update on June 11, 2026, with a new tutorial.
+
+**Why it's worth it.** It's one of the few places where a space agency lets you drive. You pick a spacecraft and you're riding it. An older NASA page says there's no download or sign-up needed and that it works on Mac, PC and mobile devices.
+
+**How to start.** Open Eyes on the Solar System, search for a mission (Voyager, Cassini, Perseverance), and follow it. Then drag the time slider backward and forward. Teachers will like that the site has a For Museums page and a lesson plan on JPL's education site.
+
+**Honest notes:** these are simulations built from NASA data, not live video. A big 3D app needs a decent connection and a reasonably modern device. Page details come from your screenshot and search-result excerpts of NASA pages, which I did not open in full, and I haven't flown any of the apps myself.
+
+If you only open one, make it the solar system, and set the clock to a day you remember.`,
+    affiliate_links: [],
+    tags: ["NASA","space","3D","solar system","asteroids","exoplanets","Mars","education","free"],
+    meta_description: "NASA's Eyes is a free set of real-time 3D web apps for exploring the solar system, near-Earth asteroids, Earth and exoplanets, using real NASA mission data.",
+    editors_note: "❌ No affiliate. Free NASA site. HEADS-UP, similar picks: Stellarium Web (Dec 28) is also a free sky/space tool; NASA's Eyes is a different experience (missions and spacecraft vs. the night sky), and I put six days between them. Also a NASA Hubble birthday tool ran earlier. Facts: your screenshot (hero Perseverance descent, four apps in the carousel with an arrow suggesting more, Explore/search bar, For Museums, FAQ, Updates), NASA/JPL pages from search (30,000 asteroids and 5 closest approaches, 1950 to 2050, 170 missions, June 11, 2026 Exoplanets update, no download or sign-up from an older NASA page). I did not use the apps. There may be more apps than the four named in the carousel. Screenshot file name: nasas-eyes.png; the 'km' control and pause button at the right of your shot are fine, but you could crop out the pause button.",
+  },
+
+  "2026-12-31": {
+    id: 256,
+    date: "2026-12-31",
+    slug: "astrology-zone",
+    headline: "BEFORE YOU WRITE ANY RESOLUTIONS, READ WHAT THE STARS SAY ABOUT JANUARY. THE WEB'S MOST FAMOUS ASTROLOGER HAS BEEN WRITING IT SINCE 1995.",
+    subheadline: "Susan Miller's Astrology Zone is one of the oldest astrology sites on the internet: long monthly forecasts for all twelve signs, plus moon and Mercury retrograde dates.",
+    site: {
+      name: "Astrology Zone by Susan Miller",
+      url: "https://www.astrologyzone.com/",
+      screenshot: "/assets/issues/astrology-zone.png",
+      category: "Entertainment / Astrology",
+      vibe: "The original internet horoscope, still written by one person",
+    },
+    body: `If you've ever looked up a horoscope online, you've probably read something shaped by Susan Miller. She launched Astrology Zone in 1995, back when most people had never used the web, and she has written the site's monthly forecasts herself ever since. Her About page says the site is visited by 13 million unique readers a year and that she has written 14 best-selling astrology books. It describes her as an accredited astrologer.
+
+**What's there.** The heart of the site is the monthly horoscope: long, detailed forecasts for each of the twelve signs, written as essays rather than three-line blurbs. Around that you'll find a Learn Astrology section, a list of Mercury retrograde dates through 2030, and eclipse dates from 1945 to 2050. The shop sells a Year Ahead 2027 wall calendar and the paid daily email. Her Moonlight: Phases of the Moon app, launched in 2022, shows moon phases, the moon's sign and void-of-course periods through 2050.
+
+**What's free and what isn't.** The monthly forecasts are the draw, but the site's pages don't spell out what stays free, so check what you can read before you decide you need a subscription. There's a main app that comes in a free version, with ads, and a paid version without them. The daily email costs money: the FAQ lists $4.99 a month, $12.99 for three months or $49.99 a year. The app's own page lists different prices, and the numbers have changed over time, so look before you buy.
+
+**Why on New Year's Eve.** It's the night people want a plan. Look up your sign, read January, and see whether it gives you something to think about. Plenty of readers treat these forecasts as a monthly ritual, and treating it as one is probably the healthiest way to use it.
+
+**Honest notes:** astrology isn't supported by scientific evidence as a way to predict events, so read it as reflection, not forecast. Susan says herself that astrology isn't about being psychic and that you have free will, according to a third-party profile. I couldn't find a disclaimer on the pages I checked. Some reviewers complain that the monthly forecast goes up late in the month, so I can't promise January's is posted today. I haven't read your sign's current forecast, so I'm not vouching for any of its predictions.
+
+Happy New Year. Read your sign, then do what you were going to do anyway.`,
+    affiliate_links: [],
+    tags: ["astrology","horoscope","Susan Miller","New Year's Eve","moon phases","entertainment","monthly forecast","Mercury retrograde"],
+    meta_description: "Susan Miller's Astrology Zone has published long monthly horoscopes for all twelve signs since 1995, plus moon, Mercury retrograde and eclipse dates. Read January before the new year.",
+    editors_note: "❌ No affiliate found (the shop sells subscriptions, a calendar and apps, but I did not look for a partner program). HEADS-UP, similar picks: Free Will Astrology ran Aug 8, so this is the second astrology site. It's here because you asked for Susan Miller and it fits New Year's Eve. Facts: astrologyzone.com's About and FAQ pages (stored copies; 13 million readers, 14 books, apps, Moonlight launch, Mercury and eclipse dates, daily email price), the product page for the app (different prices, $6.99 / $17.99 / $59.99), and an older App Store listing (also shows prices; the copy says prices differ), plus a Hairpin and a Harper's Bazaar profile and Trustpilot reviews for the 'late forecasts' complaint. 'Free vs paid' is not clear on the site, so the copy says so. I did not read any forecast, so I can't say whether January 2027 is up. Please look before this runs. The 'no scientific evidence' sentence is my own addition and is standard. Screenshot to capture: the Astrology Zone home page, top of the page (avoid a popup or an ad if one shows). Dated Dec 31, the last open date of 2026.",
+  },
+
+  "2026-12-30": {
+    id: 255,
+    date: "2026-12-30",
+    slug: "long-now",
+    headline: "A CLOCK DESIGNED TO TICK ONCE A YEAR FOR 10,000 YEARS IS BEING BUILT INSIDE A TEXAS MOUNTAIN. THE PEOPLE BUILDING IT WANT YOU TO THINK ABOUT THE NEXT CENTURY, NOT THE NEXT QUARTER.",
+    subheadline: "The Long Now Foundation builds a 10,000-year mechanical clock, runs talks and long-term projects, and writes the year with five digits. It is a good place to be on the second-to-last day of 2026.",
+    site: {
+      name: "The Long Now Foundation",
+      url: "https://longnow.org/",
+      screenshot: "/assets/issues/long-now.png",
+      category: "Ideas / Nonprofits",
+      vibe: "A site that thinks in millennia",
+    },
+    body: `Most of the web is built for right now. The Long Now Foundation is built for the next ten thousand years. It's a San Francisco nonprofit that says it was founded in 01996 (note the extra zero) to encourage long-term thinking and responsibility, and its flagship project is a clock.
+
+**The clock.** The site describes the 10,000-year clock as a mechanical monument inside a mountain in West Texas, designed to keep accurate time for ten millennia. The page says the clock shaft is 500 feet tall and 12 feet wide. It's entirely mechanical: a pendulum handles daily timekeeping, sunlight heats air in a solar synchronizer that sets solar noon, and a chime generator can produce over 3.5 million bell sequences without repeating. Visitors will wind it by hand to update the dials and ring the chimes. Five design principles guide it: longevity, maintainability (the site says it uses Bronze Age technology), transparency, evolvability and scalability.
+
+**Where it stands.** According to the site's summer 2026 update, the clock is now in Jeff Bezos's hands, and he and his team are finishing the anniversary displays and commissioning before opening it to visitors. The bells first rang in 2022, and the clock first synchronized to the sun at solar noon on the 2025 summer solstice. Visits will start at dawn and involve a long hike, and the site says Bezos has promised Long Now members priority once visits open. Smithsonian Magazine and others report that Bezos funded the project and that it sits on property he owns.
+
+**Beyond the clock.** The site links to Talks (live attendance plus a podcast), essays under Ideas, a San Francisco venue called The Interval, the Rosetta project on endangered languages, a store and membership. Musician Brian Eno, a Long Now board member, built a never-repeating melody generator for the clock's chimes, per the World Economic Forum.
+
+**Honest notes:** the clock isn't open to the public, so what you can read is the plan, the photos and the updates. The site's status note is from this summer, so check for newer news. It sits close to an earlier pick, the Future Library in Norway, which is also an art project about waiting.
+
+On the second-to-last day of 2026, spend ten minutes there. It's a good way to see how short a year is.`,
+    affiliate_links: [],
+    tags: ["long-term thinking","10,000 year clock","Long Now","time","nonprofit","ideas","Texas","talks"],
+    meta_description: "The Long Now Foundation is building a mechanical clock meant to run for 10,000 years inside a Texas mountain, and publishes talks and projects about long-term thinking.",
+    editors_note: "❌ No affiliate. The foundation sells things in a shop and has paid memberships, but nothing I saw is an affiliate program. HEADS-UP, similar picks: Future Library (Jun 8) and Future Timeline (Jun 13) have a similar long-view theme; Long Now is a different organization and project, but you may find the run too 'future-y'. Facts: longnow.org's clock page (a stored copy from Dec 21; size, mechanism, principles, 2022 and 2025 milestones, the summer 2026 status, visiting), Smithsonian Magazine and the World Economic Forum for Bezos funding and Eno, plus the Long Now's own description of its 01996 founding. I did not verify that the status is still current, and the Eno claim is from the WEF, not the site. Screenshot to capture: longnow.org home page top, or the clock page. Dated Dec 30.",
+  },
+
+  "2026-12-29": {
+    id: 254,
+    date: "2026-12-29",
+    slug: "year-in-search-2026",
+    headline: "WHAT DID THE WORLD WONDER ABOUT IN 2026? GOOGLE JUST PUBLISHED THE ANSWER, AND THE BIGGEST SEARCH OF ALL IS BORING.",
+    subheadline: "Google's Year in Search 2026 is an interactive look back at the people, events and questions that surged in search this year, in more than 70 countries.",
+    site: {
+      name: "Google Year in Search 2026",
+      url: "https://trends.withgoogle.com/year-in-search/2026/",
+      screenshot: "/assets/issues/year-in-search-2026.png",
+      category: "Culture / Data",
+      vibe: "The year, told by what we typed at 2 a.m.",
+    },
+    body: `Every December, Google publishes a snapshot of what the world was curious about. The 2026 edition went up on December 9, and it works as a free, interactive scrapbook of the year in questions.
+
+**How it works.** Year in Search isn't a list of the most popular searches. Google's methodology counts a search only if it surged: it had to rise at least ten times over at least one month compared with the previous year. The window runs from January 1 to November 23, 2026, across more than 70 countries, and the lists are broken into categories such as people, events, sports, entertainment, games and music.
+
+**The headline results.** Coverage says the FIFA World Cup topped the U.S. trending list. Google's own post says sports brought people together, and it highlights viral questions that start with "how do you pronounce" and "why is" followed by whatever was suddenly famous. It also points to odd trending objects, with NeeDohs and dumpling squishies among its examples. (If you look at the raw volume instead, one outlet reported that the top search of 2026 was just "Google.")
+
+**The other story.** Alongside the lists, Google's head of Search said that queries of more than 15 words have tripled and that queries in AI Mode were on average three times longer than traditional ones. People are asking longer, more conversational questions now.
+
+**Why it's worth a click.** It's a quick way to remember what 2026 felt like, and to notice what you'd forgotten. Browse the lists, then ask yourself what you searched this year that would never make anyone's chart.
+
+**Honest notes:** this is a Google marketing project about its own product, and it measures surges, not overall popularity. It stops on November 23, so anything from the last five weeks of the year is missing. I couldn't open the interactive site itself, only Google's blog post and coverage, so I can't tell you what each country's list shows.
+
+If you want to compare, Google Trends lets you check any phrase yourself.`,
+    affiliate_links: [],
+    tags: ["Google","year in review","trends","search","2026","culture","data","World Cup"],
+    meta_description: "Google's Year in Search 2026 shows what surged in search this year in more than 70 countries, from the World Cup to viral questions. Browse the lists before the year ends.",
+    editors_note: "❌ No affiliate. Facts: Google's Year in Search blog post by Simon Rogers (a stored copy; I could read only that post, not the interactive site), Google's companion blog on how people searched (15-word queries tripled, AI Mode queries three times longer), the Social Media Today and Search Engine Journal write-ups for the methodology (10x increase, Jan 1 to Nov 23, 70+ countries) and 'World Cup tops U.S. trending', and IFLScience for the 'Google' line. I could not open trends.withgoogle.com/year-in-search/2026/ myself, so the copy doesn't describe individual lists; please look at it before running. The URL is from Google's post. This is Google marketing, and the copy says so. Screenshot to capture: the Year in Search 2026 landing page. Dated Dec 29.",
+  },
+
+  "2026-12-28": {
+    id: 253,
+    date: "2026-12-28",
+    slug: "stellarium-web",
+    headline: "WHAT WAS IN THE SKY THE NIGHT YOU WERE BORN? THIS PLANETARIUM RUNS IN YOUR BROWSER.",
+    subheadline: "Stellarium Web shows a realistic star map for any place and any time, with stars, constellations, planets, the Moon, deep-sky objects and satellites.",
+    site: {
+      name: "Stellarium Web",
+      url: "https://stellarium.com/sky",
+      screenshot: "/assets/issues/stellarium-web.png",
+      category: "Free Tools / Science",
+      vibe: "A planetarium you can scrub through time",
+    },
+    body: `A good time to look up is the end of the year, when it's dark early and the sky is clear. Stellarium Web puts a planetarium in a browser tab. The page describes it as a star map for any place and time, showing the sky just like what you see with the naked eye, binoculars or a telescope.
+
+**What it shows.** Stars, constellations, planets, the Moon, deep-sky objects and satellites. Because it works for any place and time, you can see the sky over your city tonight, or the sky from the same place on any date you pick.
+
+**Ideas for this week.**
+- Set it to midnight on New Year's Eve and see what's overhead as 2027 starts where you are.
+- Set it to your birthday and your birthplace.
+- Pick a date you remember (a wedding, a move, a trip) and see the Moon that night.
+- Find which of the bright dots outside your window is a planet.
+
+**The desktop version.** Stellarium is a long-running open-source planetarium for Windows, Mac and Linux, licensed under the GNU General Public License. The web edition is a separate project, which the Stellarium Labs page describes as an online planetarium still in beta.
+
+**Honest notes:** the page doesn't say what the web version costs, and it doesn't say who is behind it beyond the Stellarium branding, so I can't confirm whether any features are paid. The Stellarium Labs page calls it a beta project and invites bug reports. It needs JavaScript and WebAssembly, so an old browser will show an error. A sky map shows where objects are, not whether you'll see them: clouds, city lights and your horizon matter. I didn't test it on a phone.
+
+Open it tonight, find a planet, and then go outside to see if you can spot it yourself.`,
+    affiliate_links: [],
+    tags: ["astronomy","stars","planetarium","night sky","free","science","Stellarium","New Year's Eve"],
+    meta_description: "Stellarium Web is an online planetarium that shows the sky for any place and time, with stars, planets, the Moon and satellites. Look up before the year ends.",
+    editors_note: "❌ No affiliate. Facts: stellarium.com/sky (stored copy: what it shows, WebAssembly requirement, no price or developer named), Stellarium Labs' product page (beta note), Wikipedia and SourceForge for the desktop app's open-source license. The copy does NOT say it is free: the page doesn't state it, and one outlet says the mobile app has optional paid extras, so the subheadline and meta don't claim it is free. Please check the price. I haven't used it. The URL is the one the old Stellarium Labs link redirects to. Screenshot to capture: stellarium.com/sky showing a sky view (avoid your own location if it shows your city name). Dated Dec 28.",
+  },
+
+  "2026-12-27": {
+    id: 252,
+    date: "2026-12-27",
+    slug: "our-world-in-data",
+    headline: "IS THE WORLD GETTING BETTER OR WORSE? THIS FREE SITE HAS 14,000 CHARTS TO CHECK YOUR HUNCH AGAINST.",
+    subheadline: "Our World in Data publishes research and data on poverty, health, climate, conflict, democracy and more, all free to use, from a team tied to the University of Oxford.",
+    site: {
+      name: "Our World in Data",
+      url: "https://ourworldindata.org/",
+      screenshot: "/assets/issues/our-world-in-data.png",
+      category: "Data / Education",
+      vibe: "The long view, in charts",
+    },
+    body: `At the end of a year, everyone has a theory about whether things are getting better or worse. Our World in Data is the place to test yours against the numbers.
+
+**What it is.** The site's mission is to publish research and data to make progress against the world's largest problems. It covers more than 120 topics, including poverty, CO2 emissions and climate change, migration, democracy, global health, population growth, armed conflicts and artificial intelligence, with more than 14,000 interactive charts and data tools. The charts are interactive, and the site says it's easy to download and reuse the data.
+
+**Who's behind it.** It's a joint effort. Researchers at the University of Oxford are the scientific contributors, and the UK nonprofit Global Change Data Lab owns, publishes and maintains the site. Max Roser founded it. It describes itself as free and non-profit, and the site says it is funded by grants and reader donations.
+
+**Free to reuse.** Its charts, articles and data are licensed under Creative Commons CC BY 4.0 unless stated otherwise, so teachers, writers and bloggers can reuse them with credit. Most of the underlying data comes from third parties such as the WHO, the UN and the World Bank, and those sources' own licenses apply.
+
+**Try this.** Pick one thing you worry about, such as child deaths, extreme poverty, deaths in war or air pollution, and look at the long-run chart for your own country. Then look at the chart for the world. Whichever way it goes, you'll see more than a year's worth of news can show.
+
+**Honest notes:** it's a data publisher, not a neutral oracle: choosing which charts to make is an editorial decision, and its stated mission is to make progress against the world's largest problems. Most charts end at the most recent data a source has released, which is often a year or more behind, so check each chart's last year before you use it to say anything about 2026. The charts are only as good as their sources, and the site tells you where each one comes from. I haven't audited any single chart.
+
+Five minutes here will change at least one thing you were sure of.`,
+    affiliate_links: [],
+    tags: ["data","charts","world","education","free","research","Oxford","statistics","progress"],
+    meta_description: "Our World in Data offers more than 14,000 free interactive charts on health, climate, poverty and more, from a nonprofit tied to Oxford. Check your hunch before the year ends.",
+    editors_note: "❌ No affiliate (nonprofit). Facts: ourworldindata.org's About page (stored copy: 120+ topics, 14,000+ charts, Oxford and Global Change Data Lab, CC BY 4.0, third-party data sources), its donate and how-to-use pages (grants and reader donations), Wikipedia (founder Max Roser). The 'data usually runs a year behind' point is a general caution, not a sourced statistic, and the copy words it as 'often'; delete it if you'd rather not hedge. The mission line is the site's own wording. I did not audit any chart. The Pudding (Dec 1) is also a data-story site, so this is a mild overlap, but it is a much bigger reference library. Screenshot to capture: ourworldindata.org home page, or one chart page that you like (a global chart works well). Dated Dec 27.",
+  },
+
+  "2026-12-26": {
+    id: 251,
+    date: "2026-12-26",
+    slug: "wayback-machine",
+    headline: "THE WEB FORGETS EVERYTHING. THIS ONE SITE HAS KEPT A TRILLION PAGES.",
+    subheadline: "The Internet Archive's Wayback Machine lets you type in a web address and see what that page looked like years ago. It passed one trillion archived pages in October 2025.",
+    site: {
+      name: "Wayback Machine",
+      url: "https://web.archive.org/",
+      screenshot: "/assets/issues/wayback-machine.png",
+      category: "Free Tools / History",
+      vibe: "A time machine for the open web",
+    },
+    body: `Links break. Companies delete pages. Websites vanish. The Wayback Machine, run by the nonprofit Internet Archive, is the closest thing the web has to a memory.
+
+**How to use it.** Paste in a web address and you get a calendar of dates on which the archive saved a copy. Click a date to see the page as it was. You can look at your old school's site, a news story that was edited, a dead link in an article, or the first version of a site you love. For a missing page, the browser extension can offer the archived copy automatically.
+
+**The scale.** On October 22, 2025, the Internet Archive celebrated one trillion web pages preserved. Coverage said the Wayback Machine takes snapshots of roughly a billion URLs a day. The Wayback Machine itself began in 2001, and the Internet Archive was founded in 1996 by Brewster Kahle.
+
+**Save something yourself.** The Save Page Now feature saves one page, once. It doesn't add the page to future crawls. If you're about to cite a web page in a paper or a dispute, a quick save gives you a permanent link.
+
+**For the end of the year:** look up your favorite website as it was in January 2026, or in 2016, or in 2006. Pull up the first site you ever made, or the one you wish you'd kept.
+
+**Honest notes:** it's a snapshot library, not a perfect copy. The help pages say that simple HTML archives best, and pages that depend on scripts can come out broken. Pages nobody links to may never be found by the crawlers, and site owners can ask for their pages to be excluded. Fast Company reported in May 2026 that some web publishers have started blocking the Wayback Machine out of fear that AI companies are scraping the material, so some recent pages may be missing. The archive is also a nonprofit that asks for donations. Archived pages can contain stale or wrong information, so check dates before you rely on one.
+
+If you only try one thing, type in a site you loved ten years ago.`,
+    affiliate_links: [],
+    tags: ["Wayback Machine","Internet Archive","web history","archive","free","preservation","nostalgia","research"],
+    meta_description: "The Wayback Machine has saved more than a trillion web pages. Type in any address and see how it looked years ago, or save a page yourself before it disappears.",
+    editors_note: "❌ No affiliate (nonprofit). HEADS-UP, similar picks: the Internet Archive's Magazine Rack ran Jul 9 and Open Library ran Jul 4, so this is the third Internet Archive-related pick; the Wayback Machine itself is a different tool. Facts: the Internet Archive blog (1 trillion pages on Oct 22, 2025), Axios and Fast Company (about a billion URLs a day; publishers blocking it, May 2026), Wikipedia (2001 launch, 1996 founding of the Archive), the Internet Archive help pages (Save Page Now saves one page once; simple HTML archives best; owners can request exclusion), and the extension store listings. The copy doesn't state an account requirement beyond 'optional'. I did not run a lookup. Screenshot to capture: web.archive.org home page (with the search box and the 'Explore more than 1 trillion web pages' line, if still shown). Dated Dec 26.",
+  },
+
+  "2026-12-25": {
+    id: 250,
+    date: "2026-12-25",
+    slug: "storycorps-archive",
+    headline: "THIS CHRISTMAS, THE BEST GIFT MIGHT BE TEN MINUTES OF YOUR GRANDMOTHER TALKING. THE LIBRARY OF CONGRESS WILL KEEP IT FOR YOU.",
+    subheadline: "The StoryCorps Archive holds interviews recorded by ordinary people with each other, all preserved at the Library of Congress. You can listen for free, and you can record your own.",
+    site: {
+      name: "StoryCorps Archive",
+      url: "https://archive.storycorps.org/",
+      screenshot: "/assets/issues/storycorps-archive.png",
+      category: "Nonprofits / Culture",
+      vibe: "The world's biggest collection of ordinary voices",
+    },
+    body: `The holiday table is the one place all year where three generations sit within arm's reach, and nobody has a recording of any of it. StoryCorps was built around that idea. Since 2003, it has invited people to sit down with someone they care about and record a real conversation.
+
+**What the archive is.** StoryCorps says every conversation recorded with it is preserved at the Library of Congress's American Folklife Center, and describes the collection as the largest single collection of human voices ever gathered. The online archive at archive.storycorps.org is where you can listen. It includes the interviews recorded by StoryCorps in its booths and on tour, plus public conversations recorded by people using the StoryCorps App and StoryCorps Connect, and new ones are added daily.
+
+**Listen first.** Search by topic, place or keyword. A free account opens more: the sign-up page says an account gives access to over 60,000 interviews that aren't visible when you're logged out.
+
+**Then record one.** Log in with your archive account to use the StoryCorps App or StoryCorps Connect, which lets you interview a loved one remotely. Wikipedia notes that interviews are archived at the Library of Congress with participant permission. Good first questions are simple: What was your childhood like? What did you want to be? What do you want people to know about you?
+
+**Honest notes:** these are real people's recordings, some of them moving or painful. StoryCorps' own pages give different participant counts (more than 400,000 on one, 700,000 on another), so I'm not printing a number. Before you upload your conversation, check whether it will be public, since recordings from the app are added to a collection at the Library of Congress that, per StoryCorps' help page, isn't open to the public there, though it can be heard through the online archive. I haven't recorded an interview myself, and I'm not sure how the sharing options work. Treat anyone else's story, including your relatives', as theirs to share.
+
+If you only do one thing today, ask someone older than you one good question, and press record.`,
+    affiliate_links: [],
+    tags: ["StoryCorps","oral history","Library of Congress","family","free","nonprofit","holidays","storytelling"],
+    meta_description: "The StoryCorps Archive preserves people's recorded conversations at the Library of Congress. Listen for free, then record a loved one this holiday with the StoryCorps app.",
+    editors_note: "❌ No affiliate (nonprofit). Facts: StoryCorps' About page, support pages and archive sign-up page (stored copies: Library of Congress, 'largest single collection of human voices', free account = 60,000+ interviews not visible logged out, App and Connect, App collection closed at the Library but accessible via the archive), plus Wikipedia, Library Journal and the Library of Congress blog. StoryCorps' own pages give different counts of participants (400,000 vs 700,000), so none is printed. I did not use the app or confirm the privacy settings for uploads; the copy asks readers to check. Christmas Day is the slot because of the family angle; the copy mentions the holidays but isn't religious. Screenshot to capture: archive.storycorps.org home page or the Interviews page; avoid showing a logged-in username. Dated Dec 25.",
+  },
+
+  "2026-12-24": {
+    id: 249,
+    date: "2026-12-24",
+    slug: "norad-tracks-santa",
+    headline: "TONIGHT, THE MILITARY THAT WATCHES THE SKY OVER NORTH AMERICA TRACKS SANTA. IT STARTED WITH A WRONG NUMBER IN 1955.",
+    subheadline: "NORAD Tracks Santa follows Santa's Christmas Eve journey live on a map, and has live volunteers on the phones. The countdown village, games and music are on the site all month.",
+    site: {
+      name: "NORAD Tracks Santa",
+      url: "https://www.noradsanta.org/",
+      screenshot: "/assets/issues/norad-tracks-santa.png",
+      category: "Holiday / Free",
+      vibe: "Air defense, but make it Christmas Eve",
+    },
+    body: `Every December 24, the North American Aerospace Defense Command, the joint U.S. and Canadian command that watches the skies for threats, spends the day on a different mission: finding Santa.
+
+**How it began.** The story, as NORAD tells it, starts on December 24, 1955. A child's wrong-number call reached Colonel Harry Shoup, the operations officer on duty, and he understood that the caller wanted to know where Santa was and played along. When NORAD was formed three years later, it took over the tradition. The Atlantic questioned in 2015 whether the first call came in on a secret military hotline, but the tradition itself is real and decades old.
+
+**What you can do.** The official site, noradsanta.org, runs all December as Santa's North Pole Village, with a countdown, games, music, a movie theater and more. It's available in nine languages: English, French, Spanish, German, Italian, Japanese, Portuguese, Chinese and Korean. On Christmas Eve, the live tracker follows his route from the North Pole to the Pacific near the International Date Line, then to New Zealand and Australia, Japan, Asia, Africa, Europe and finally the Americas, per NORAD. This year, live tracking runs from 4 a.m. Mountain Time on December 24 through the early hours of December 25.
+
+**Call a human.** Volunteers answer the phone at 1-877-HI-NORAD (1-877-446-6723). ABC reported that more than 1,000 volunteers take the calls, and a web-based calling option on the site makes it easier to reach them from outside North America. There are also official apps for iPhone and Android. The Korea Herald reports the call center offers translation in more than 200 languages. The calls are friendly: volunteers have said they sometimes reassure kids that Santa isn't stuck in space.
+
+**Honest notes:** this is a tradition and a good one, not a measurement of anything. The tracker is entertainment for kids, run by volunteers. Hours and some details differ slightly between news reports, so check the site for the exact times in your time zone. Google runs a similar Santa Tracker, which some families like better. The site includes a web store, so expect some selling.
+
+Whatever you believe, kids ask where he is. Now there's a number to call.`,
+    affiliate_links: [],
+    tags: ["Christmas","Santa","NORAD","holiday","free","kids","tradition","Christmas Eve","family"],
+    meta_description: "NORAD Tracks Santa follows Santa's Christmas Eve flight live, with a phone line staffed by volunteers and a holiday village all December. Here is how it started in 1955.",
+    editors_note: "❌ No affiliate (a U.S. and Canadian military project; the site has a web store, which the copy mentions). Facts: Fox TV stations' NORAD Santa Tracker 2026 article (1955 call, Col. Harry Shoup, formed three years later, phone number, 6 a.m. ET start), ABC (more than 1,000 volunteers, web calling, nine languages), Korea Herald (live tracking window 4 a.m. MST Dec 24 to 3 a.m. Dec 25; 200+ languages), AOL and the Denver Gazette (village features), TechCrunch (apps). Reports differ on the exact phone hours, so the copy points to the site. The Atlantic's 2015 doubt about the origin story is from an ABC article's closing line. I did not open noradsanta.org (the fetch was refused), so the Village features come from news coverage. Please look at the live site. The 'Google Santa Tracker' mention is brief on purpose. Screenshot to capture: noradsanta.org home page on Dec 24, ideally with the live map or countdown showing. Dated Dec 24, Christmas Eve.",
   },
 
   "2026-12-23": {
